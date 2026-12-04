@@ -4,7 +4,7 @@ from __future__ import annotations
 
 import hashlib
 import json
-from pathlib import PurePath
+from pathlib import PurePosixPath, PureWindowsPath
 
 from . import __version__
 from .diff import Change, DiffResult
@@ -138,8 +138,11 @@ def json_dump(obj: dict) -> str:
 def _artifact_uri(source: str | None) -> str:
     if not source:
         return "sbom.json"
-    p = PurePath(source)
-    return p.name if p.is_absolute() or p.anchor else p.as_posix()
+    # Judge absoluteness by both path flavors so a Windows path never leaks on Linux.
+    win, posix = PureWindowsPath(source), PurePosixPath(source)
+    if win.anchor or posix.is_absolute():
+        return win.name
+    return win.as_posix()
 
 
 def _result(rule_id: str, message: str, uri: str, logical: str | None, fp_parts: list[str], level: str | None = None):
