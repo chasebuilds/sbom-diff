@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sbom-diff"
+version = "0.1.0"
+description = "Diff two SBOMs (CycloneDX or SPDX), check license policy, and score NTIA completeness. Stdlib only."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "chasebuilds" }]
+dependencies = []
+keywords = ["sbom", "cyclonedx", "spdx", "purl", "license", "supply-chain", "sarif", "ntia"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "Topic :: Software Development :: Quality Assurance",
+  "Environment :: Console",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6"]
+
+[project.urls]
+Homepage = "https://github.com/chasebuilds/sbom-diff"
+"Companion tool" = "https://github.com/chasebuilds/osv-lockcheck"
+
+[project.scripts]
+sbom-diff = "sbom_diff.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+sbom_diff = ["data/*.json", "report_template.html"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["B905"]  # zip() lengths are equal by construction here

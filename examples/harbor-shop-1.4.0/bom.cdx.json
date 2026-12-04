@@ -1,0 +1,753 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "serialNumber": "urn:uuid:190afb7e-147a-5fbb-84bf-2e8574fb4a46",
+  "version": 1,
+  "metadata": {
+    "timestamp": "2026-03-02T15:04:05Z",
+    "tools": {
+      "components": [
+        {
+          "type": "application",
+          "name": "sbom-diff",
+          "version": "0.1.0"
+        }
+      ]
+    },
+    "component": {
+      "type": "application",
+      "bom-ref": "pkg:generic/harbor-shop@1.4.0",
+      "name": "harbor-shop",
+      "version": "1.4.0",
+      "supplier": {
+        "name": "Harbor Example Co"
+      },
+      "licenses": [
+        {
+          "license": {
+            "id": "LicenseRef-Harbor-Proprietary"
+          }
+        }
+      ],
+      "purl": "pkg:generic/harbor-shop@1.4.0"
+    }
+  },
+  "components": [
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/flask@2.3.3",
+      "name": "flask",
+      "version": "2.3.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9c5fdf7935581b4858d82de4edd820c29fb1b06eb1269c13d550ce58ec739ba9"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/flask@2.3.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/werkzeug@2.3.8",
+      "name": "werkzeug",
+      "version": "2.3.8",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "514398292fe38e4ee70116fe07433a98f9f2eae546506bebca4868c4340c6eda"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/werkzeug@2.3.8"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/jinja2@3.1.2",
+      "name": "jinja2",
+      "version": "3.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27cd6e71a078a6b92e4bb2639f5aca08022f21a25827b52091dbad9cbb2d16b8"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/jinja2@3.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/markupsafe@2.1.3",
+      "name": "markupsafe",
+      "version": "2.1.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "73781d29d9fa46d8809a3ed5ca5bd01c07d08fd58efa1ab9f1198eb24292887e"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/markupsafe@2.1.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/itsdangerous@2.1.2",
+      "name": "itsdangerous",
+      "version": "2.1.2",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "110cde7a16ae673da7b36bccd244b4f30391b37363f894f243875e570e4ef2cb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/itsdangerous@2.1.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/click@8.1.7",
+      "name": "click",
+      "version": "8.1.7",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7147a450b3716c4be76d797eddbefae0e1fbfc71a34bdd0dddfc03f38d14da53"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/click@8.1.7"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/requests@2.31.0",
+      "name": "requests",
+      "version": "2.31.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "f3d5e9e20f06a16bb35e95541514ed239c9220b9aec3866304a46b7cf1b14923"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/requests@2.31.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/urllib3@1.26.18",
+      "name": "urllib3",
+      "version": "1.26.18",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "4be13547ac51ff4ea2e722474950119d57e26e08e8f930795e37faeb9a01a58c"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/urllib3@1.26.18"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/certifi@2024.7.4",
+      "name": "certifi",
+      "version": "2024.7.4",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "7ce601ceeed50ea7def843cf3c195df30de76f6f83ed76f9cac43f5fe7e06996"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MPL-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/certifi@2024.7.4"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/idna@3.6",
+      "name": "idna",
+      "version": "3.6",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "55661ee46c239d203b60dd7c832c5fa2228732f2c3fba2bf67ebd8f595bea0b0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "BSD-3-Clause"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/idna@3.6"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/chardet@5.2.0",
+      "name": "chardet",
+      "version": "5.2.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "77d128f211452ee0986d020d97e9c5e61ab07c73b99451d73278d7b531a53982"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-2.1-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/chardet@5.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/pyyaml@6.0.1",
+      "name": "pyyaml",
+      "version": "6.0.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5f8178ee26ab32f3555fb574856f354dc34152a4657e3401ef1c152158885cf2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/pyyaml@6.0.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/psycopg2@2.9.9",
+      "name": "psycopg2",
+      "version": "2.9.9",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "d55212a8355f0609bc015f57030503eebf10ecde0ecafc79f304f7cbfa4652c1"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "LGPL-3.0-or-later"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/psycopg2@2.9.9"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:pypi/harbor-utils@0.9.0",
+      "name": "harbor-utils",
+      "version": "0.9.0",
+      "supplier": {
+        "name": "Harbor Example Co"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "44c5791d54c1b5d59027ce5a73d9ff962adadc4f95b648f53f6ffde29469a895"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:pypi/harbor-utils@0.9.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/react@18.2.0",
+      "name": "react",
+      "version": "18.2.0",
+      "supplier": {
+        "name": "Meta"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "5a15b3ceb93dad2e9689c4c64a4be30ab44f4db31d18f994a5fbf7d51c12f907"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/react@18.2.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/loose-envify@1.4.0",
+      "name": "loose-envify",
+      "version": "1.4.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c8ece6852abbaaedec273a2843fb9992d4e85f7e48fcfb3409b6c267d36a24e0"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/loose-envify@1.4.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/js-tokens@4.0.0",
+      "name": "js-tokens",
+      "version": "4.0.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "0e4f05d26010299a7aaa3e12018195eceb1d3deb04bf19f761ad9a05be3fdc60"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/js-tokens@4.0.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/lodash@4.17.20",
+      "name": "lodash",
+      "version": "4.17.20",
+      "supplier": {
+        "name": "OpenJS Foundation"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "a10f46bab360ce7365b7838a2db8ca333a2d90e7b1a59a62aa5e9cbacac19d02"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/lodash@4.17.20"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/jszip@3.10.1",
+      "name": "jszip",
+      "version": "3.10.1",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "c965ccd351962cb1ca9bb1d1af337ee3e910dd0c0a047346b4296f0d3da3812c"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT OR GPL-3.0-or-later"
+        }
+      ],
+      "purl": "pkg:npm/jszip@3.10.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/pako@1.0.11",
+      "name": "pako",
+      "version": "1.0.11",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "abd2f783ed47009d4a5b140d18ba5063faac77e610765912755e64eeb4f1fc1b"
+        }
+      ],
+      "licenses": [
+        {
+          "expression": "MIT AND Zlib"
+        }
+      ],
+      "purl": "pkg:npm/pako@1.0.11"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/axios@1.6.0",
+      "name": "axios",
+      "version": "1.6.0",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "83cec6a0e79cbfdc3db9692bbe256e2d48441c56ba863f9425f056363561530a"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/axios@1.6.0"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:npm/follow-redirects@1.15.3",
+      "name": "follow-redirects",
+      "version": "1.15.3",
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "9e9336f229b1794d990284c130c1295bf8e799f209d0ed2cd876020b98c335bb"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "MIT"
+          }
+        }
+      ],
+      "purl": "pkg:npm/follow-redirects@1.15.3"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "name": "log4j-core",
+      "version": "2.14.1",
+      "supplier": {
+        "name": "The Apache Software Foundation"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "27620e88ddaca143c3d3d5b04a39d9d5eee5a030bdec0a03ef793e97753d5f2f"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "name": "log4j-api",
+      "version": "2.14.1",
+      "supplier": {
+        "name": "The Apache Software Foundation"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "41e197c52f08be0f9063991814dcc86a6a527e371d4f2f99c495e3fe1dc6dd12"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "name": "jackson-databind",
+      "version": "2.15.2",
+      "supplier": {
+        "name": "FasterXML"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "232350bee948ffe7f809c929773d971c2e052f208048add0a0d0bae7f62af523"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "name": "jackson-core",
+      "version": "2.15.2",
+      "supplier": {
+        "name": "FasterXML"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "2c2473a5818cf3ba963d0d00733f732f04448a101253937fb26045ee1c6eabf2"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2"
+    },
+    {
+      "type": "library",
+      "bom-ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "name": "jackson-annotations",
+      "version": "2.15.2",
+      "supplier": {
+        "name": "FasterXML"
+      },
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6326a92bac1927008a1d57a4acf32c47c646bbf5a013a33db94eb9a45f3fdec3"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "id": "Apache-2.0"
+          }
+        }
+      ],
+      "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2"
+    }
+  ],
+  "dependencies": [
+    {
+      "ref": "pkg:generic/harbor-shop@1.4.0",
+      "dependsOn": [
+        "pkg:pypi/flask@2.3.3",
+        "pkg:pypi/requests@2.31.0",
+        "pkg:pypi/pyyaml@6.0.1",
+        "pkg:pypi/psycopg2@2.9.9",
+        "pkg:pypi/harbor-utils@0.9.0",
+        "pkg:npm/react@18.2.0",
+        "pkg:npm/lodash@4.17.20",
+        "pkg:npm/jszip@3.10.1",
+        "pkg:npm/axios@1.6.0",
+        "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/flask@2.3.3",
+      "dependsOn": [
+        "pkg:pypi/werkzeug@2.3.8",
+        "pkg:pypi/jinja2@3.1.2",
+        "pkg:pypi/itsdangerous@2.1.2",
+        "pkg:pypi/click@8.1.7"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/werkzeug@2.3.8",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@2.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/jinja2@3.1.2",
+      "dependsOn": [
+        "pkg:pypi/markupsafe@2.1.3"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/requests@2.31.0",
+      "dependsOn": [
+        "pkg:pypi/urllib3@1.26.18",
+        "pkg:pypi/certifi@2024.7.4",
+        "pkg:pypi/idna@3.6",
+        "pkg:pypi/chardet@5.2.0"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/harbor-utils@0.9.0",
+      "dependsOn": [
+        "pkg:pypi/requests@2.31.0",
+        "pkg:pypi/pyyaml@6.0.1"
+      ]
+    },
+    {
+      "ref": "pkg:npm/react@18.2.0",
+      "dependsOn": [
+        "pkg:npm/loose-envify@1.4.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/loose-envify@1.4.0",
+      "dependsOn": [
+        "pkg:npm/js-tokens@4.0.0"
+      ]
+    },
+    {
+      "ref": "pkg:npm/jszip@3.10.1",
+      "dependsOn": [
+        "pkg:npm/pako@1.0.11"
+      ]
+    },
+    {
+      "ref": "pkg:npm/axios@1.6.0",
+      "dependsOn": [
+        "pkg:npm/follow-redirects@1.15.3"
+      ]
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1",
+      "dependsOn": [
+        "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+      ]
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2",
+      "dependsOn": [
+        "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+        "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2"
+      ]
+    },
+    {
+      "ref": "pkg:pypi/markupsafe@2.1.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/itsdangerous@2.1.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/click@8.1.7",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/urllib3@1.26.18",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/certifi@2024.7.4",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/idna@3.6",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/chardet@5.2.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/pyyaml@6.0.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:pypi/psycopg2@2.9.9",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/js-tokens@4.0.0",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/lodash@4.17.20",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/pako@1.0.11",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:npm/follow-redirects@1.15.3",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2",
+      "dependsOn": []
+    },
+    {
+      "ref": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2",
+      "dependsOn": []
+    }
+  ]
+}

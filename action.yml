@@ -1,0 +1,56 @@
+name: sbom-diff
+description: Diff two SBOMs (CycloneDX or SPDX), check license policy, and upload SARIF or a PR comment body.
+author: chasebuilds
+branding:
+  icon: git-pull-request
+  color: orange
+
+inputs:
+  old:
+    description: Path to the SBOM of the previous release (CycloneDX JSON/XML or SPDX JSON/tag-value).
+    required: true
+  new:
+    description: Path to the SBOM of this release.
+    required: true
+  policy:
+    description: Optional license policy TOML, evaluated on the new SBOM.
+    required: false
+    default: ""
+  format:
+    description: Output format (text, json, sarif, markdown, html).
+    required: false
+    default: sarif
+  output:
+    description: Where to write the report.
+    required: false
+    default: sbom-diff.sarif
+  fail-on:
+    description: Comma list that fails the step (hash, downgrade, major, license-change, new-transitive, policy, any).
+    required: false
+    default: hash,policy
+
+outputs:
+  report:
+    description: Path of the written report.
+    value: ${{ inputs.output }}
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v7
+      with:
+        python-version: "3.12"
+    - shell: bash
+      run: python -m pip install "${{ github.action_path }}"
+    - shell: bash
+      env:
+        OLD: ${{ inputs.old }}
+        NEW: ${{ inputs.new }}
+        POLICY: ${{ inputs.policy }}
+        FORMAT: ${{ inputs.format }}
+        OUTPUT: ${{ inputs.output }}
+        FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        args=(diff "$OLD" "$NEW" -f "$FORMAT" -o "$OUTPUT" --fail-on "$FAIL_ON")
+        if [ -n "$POLICY" ]; then args+=(--policy "$POLICY"); fi
+        sbom-diff "${args[@]}"

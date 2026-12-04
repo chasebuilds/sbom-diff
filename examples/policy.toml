@@ -1,0 +1,18 @@
+# Example license policy for harbor-shop.
+# Categories are sbom-diff's own grouping of the bundled SPDX subset (see README).
+
+[licenses]
+allow_categories = ["permissive", "public-domain"]
+deny_categories = ["network-copyleft", "source-available"]
+allow = ["MPL-2.0", "LGPL-2.1-or-later", "LGPL-3.0-or-later", "LicenseRef-Harbor-Proprietary"]
+deny = ["GPL-3.0-only"]
+allow_exceptions = ["Classpath-exception-2.0"]
+unknown = "warn"
+missing = "warn"
+
+# Our own utility library moved to BUSL-1.1. Legal signed off for internal use.
+[[exceptions]]
+component = "pkg:pypi/harbor-utils"
+licenses = ["BUSL-1.1"]
+reason = "Internal library, BUSL use grant covers us (ticket LEGAL-42)"
+expires = "2027-06-30"

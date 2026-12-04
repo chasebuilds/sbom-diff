@@ -1,0 +1,456 @@
+SPDXVersion: SPDX-2.3
+DataLicense: CC0-1.0
+SPDXID: SPDXRef-DOCUMENT
+DocumentName: harbor-shop
+DocumentNamespace: https://example.com/spdxdocs/harbor-shop-e7b014db-0809-5467-939f-5a0320f6641e
+Creator: Organization: Harbor Example Co Build Team
+Creator: Tool: sbom-diff-0.1.0
+Created: 2026-05-11T09:30:00Z
+
+PackageName: harbor-shop
+SPDXID: SPDXRef-pkg-generic-harbor-shop-1.5.0
+PackageVersion: 1.5.0
+PackageSupplier: Organization: Harbor Example Co
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageLicenseConcluded: LicenseRef-Harbor-Proprietary
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:generic/harbor-shop@1.5.0
+
+PackageName: flask
+SPDXID: SPDXRef-pkg-pypi-flask-3.0.3
+PackageVersion: 3.0.3
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: ac67ca4d29df6a66cf737f8a6db50bb11717f51405cebde32bfe41c9b9b8398e
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/flask@3.0.3
+
+PackageName: werkzeug
+SPDXID: SPDXRef-pkg-pypi-werkzeug-3.0.3
+PackageVersion: 3.0.3
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 9c47f6f733f4449eeb630624e2653e04d28e2e41863b14ac2a515558c7402ce0
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/werkzeug@3.0.3
+
+PackageName: jinja2
+SPDXID: SPDXRef-pkg-pypi-jinja2-3.1.2
+PackageVersion: 3.1.2
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 27cd6e71a078a6b92e4bb2639f5aca08022f21a25827b52091dbad9cbb2d16b8
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/jinja2@3.1.2
+
+PackageName: markupsafe
+SPDXID: SPDXRef-pkg-pypi-markupsafe-2.1.3
+PackageVersion: 2.1.3
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 73781d29d9fa46d8809a3ed5ca5bd01c07d08fd58efa1ab9f1198eb24292887e
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/markupsafe@2.1.3
+
+PackageName: itsdangerous
+SPDXID: SPDXRef-pkg-pypi-itsdangerous-2.1.2
+PackageVersion: 2.1.2
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 110cde7a16ae673da7b36bccd244b4f30391b37363f894f243875e570e4ef2cb
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/itsdangerous@2.1.2
+
+PackageName: click
+SPDXID: SPDXRef-pkg-pypi-click-8.1.7
+PackageVersion: 8.1.7
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 7147a450b3716c4be76d797eddbefae0e1fbfc71a34bdd0dddfc03f38d14da53
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/click@8.1.7
+
+PackageName: requests
+SPDXID: SPDXRef-pkg-pypi-requests-2.32.3
+PackageVersion: 2.32.3
+PackageSupplier: Organization: Python Software Foundation
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: a3cde83c083efc08b0096bf81da463eb3547ab4cf1871aed342d77ee45678889
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/requests@2.32.3
+
+PackageName: urllib3
+SPDXID: SPDXRef-pkg-pypi-urllib3-2.2.2
+PackageVersion: 2.2.2
+PackageSupplier: Organization: urllib3 maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 965092a726ab8a06924d7888a824b385467096491e191b586137e8e3d62cec68
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/urllib3@2.2.2
+
+PackageName: certifi
+SPDXID: SPDXRef-pkg-pypi-certifi-2024.7.4
+PackageVersion: 2024.7.4
+PackageSupplier: Organization: certifi maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 7ff4079958bf5a0e0f60f3c81bddecc06ff914476981f1a13907b3c00b0be696
+PackageLicenseConcluded: MPL-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/certifi@2024.7.4
+
+PackageName: idna
+SPDXID: SPDXRef-pkg-pypi-idna-3.6
+PackageVersion: 3.6
+PackageSupplier: Organization: idna maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 55661ee46c239d203b60dd7c832c5fa2228732f2c3fba2bf67ebd8f595bea0b0
+PackageLicenseConcluded: BSD-3-Clause
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/idna@3.6
+
+PackageName: pyyaml
+SPDXID: SPDXRef-pkg-pypi-pyyaml-5.4.1
+PackageVersion: 5.4.1
+PackageSupplier: Organization: The YAML Project
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 776921354f4254c347b9866dcf323393a206c442524dd2443eb1462a31628eb9
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/pyyaml@5.4.1
+
+PackageName: psycopg2
+SPDXID: SPDXRef-pkg-pypi-psycopg2-2.9.9
+PackageVersion: 2.9.9
+PackageSupplier: Organization: psycopg maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: d55212a8355f0609bc015f57030503eebf10ecde0ecafc79f304f7cbfa4652c1
+PackageLicenseConcluded: LGPL-3.0-or-later
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/psycopg2@2.9.9
+
+PackageName: harbor-utils
+SPDXID: SPDXRef-pkg-pypi-harbor-utils-0.10.0
+PackageVersion: 0.10.0
+PackageSupplier: Organization: Harbor Example Co
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 45a27aeff142a3cd0ad1d9ff3827e373db25b6b1c871bbb39c5bb84d3aa88d3f
+PackageLicenseConcluded: BUSL-1.1
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/harbor-utils@0.10.0
+
+PackageName: react
+SPDXID: SPDXRef-pkg-npm-react-18.2.0
+PackageVersion: 18.2.0
+PackageSupplier: Organization: Meta
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 5a15b3ceb93dad2e9689c4c64a4be30ab44f4db31d18f994a5fbf7d51c12f907
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/react@18.2.0
+
+PackageName: loose-envify
+SPDXID: SPDXRef-pkg-npm-loose-envify-1.4.0
+PackageVersion: 1.4.0
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: c8ece6852abbaaedec273a2843fb9992d4e85f7e48fcfb3409b6c267d36a24e0
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/loose-envify@1.4.0
+
+PackageName: js-tokens
+SPDXID: SPDXRef-pkg-npm-js-tokens-4.0.0
+PackageVersion: 4.0.0
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 0e4f05d26010299a7aaa3e12018195eceb1d3deb04bf19f761ad9a05be3fdc60
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/js-tokens@4.0.0
+
+PackageName: lodash
+SPDXID: SPDXRef-pkg-npm-lodash-4.17.21
+PackageVersion: 4.17.21
+PackageSupplier: Organization: OpenJS Foundation
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 85bf94dccc3303c7b2736e20743c2fb12b4230e49da1dc261dafe6501cb9ae7f
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/lodash@4.17.21
+
+PackageName: jszip
+SPDXID: SPDXRef-pkg-npm-jszip-3.10.1
+PackageVersion: 3.10.1
+PackageSupplier: Organization: jszip maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: c965ccd351962cb1ca9bb1d1af337ee3e910dd0c0a047346b4296f0d3da3812c
+PackageLicenseConcluded: MIT OR GPL-3.0-or-later
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/jszip@3.10.1
+
+PackageName: pako
+SPDXID: SPDXRef-pkg-npm-pako-1.0.11
+PackageVersion: 1.0.11
+PackageSupplier: Organization: pako maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: abd2f783ed47009d4a5b140d18ba5063faac77e610765912755e64eeb4f1fc1b
+PackageLicenseConcluded: MIT AND Zlib
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/pako@1.0.11
+
+PackageName: axios
+SPDXID: SPDXRef-pkg-npm-axios-1.7.2
+PackageVersion: 1.7.2
+PackageSupplier: Organization: axios maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 78b9ddd2bb8b05e19b539d45a6b4c852a667e919f77fe5158fd46fa894a64473
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/axios@1.7.2
+
+PackageName: follow-redirects
+SPDXID: SPDXRef-pkg-npm-follow-redirects-1.15.6
+PackageVersion: 1.15.6
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: ed32b0ba2df95357ea44f3131bf85a6db2c4f6159a26db6c352ece793c1956f7
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/follow-redirects@1.15.6
+
+PackageName: log4j-core
+SPDXID: SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1
+PackageVersion: 2.17.1
+PackageSupplier: Organization: The Apache Software Foundation
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 2e349c3b733547ca69b200edb1a46e95fe6bfe5a5adbe599648fdc8293fa08b5
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1
+
+PackageName: log4j-api
+SPDXID: SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.17.1
+PackageVersion: 2.17.1
+PackageSupplier: Organization: The Apache Software Foundation
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: f6ca4d43edbc8522aa69076dbdc6392a688c9f5e89530d5256b18f72771ef6f5
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1
+
+PackageName: jackson-databind
+SPDXID: SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1
+PackageVersion: 2.17.1
+PackageSupplier: Organization: FasterXML
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 6018f9f30e5f79ce841df54c0fb671a413d11e0f12c520d8e6afaa9e879bc077
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1
+
+PackageName: jackson-core
+SPDXID: SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.17.1
+PackageVersion: 2.17.1
+PackageSupplier: Organization: FasterXML
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 5eba1f8038ff8ae9c07705b2ebf814b4c09fb679d9c2845909d93d9ff03aa801
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1
+
+PackageName: jackson-annotations
+SPDXID: SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.17.1
+PackageVersion: 2.17.1
+PackageSupplier: Organization: FasterXML
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 2f49911c59d30840b9f1c3dadd8d588302ad937e972d8f70bf6c80d965012e42
+PackageLicenseConcluded: Apache-2.0
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1
+
+PackageName: blinker
+SPDXID: SPDXRef-pkg-pypi-blinker-1.8.2
+PackageVersion: 1.8.2
+PackageSupplier: Organization: Pallets
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 35c046c740ac674071ee1f9095f251f2202de25cd73b32ee8f36dd9137685f90
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/blinker@1.8.2
+
+PackageName: charset-normalizer
+SPDXID: SPDXRef-pkg-pypi-charset-normalizer-3.3.2
+PackageVersion: 3.3.2
+PackageSupplier: Organization: charset-normalizer maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: ce9ace9b029f240402a5247898318a97c06f7980bcc152352edcb1d4bcb37a30
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/charset-normalizer@3.3.2
+
+PackageName: flask-limiter
+SPDXID: SPDXRef-pkg-pypi-flask-limiter-3.7.0
+PackageVersion: 3.7.0
+PackageSupplier: Organization: flask-limiter maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 25cfc06e01f7ea17aa5379b66f56bc2eb10c149e9dae7db713fe11ec729dd576
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/flask-limiter@3.7.0
+
+PackageName: limits
+SPDXID: SPDXRef-pkg-pypi-limits-3.13.0
+PackageVersion: 3.13.0
+PackageSupplier: Organization: limits maintainers
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: feb3eae3d5e46c7f0c72216a190c9b9801b00934dc1b447e363e2c5a4a7cc368
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/limits@3.13.0
+
+PackageName: deprecated
+SPDXID: SPDXRef-pkg-pypi-deprecated-1.2.14
+PackageVersion: 1.2.14
+PackageSupplier: NOASSERTION
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: eb1449eb78f4cb6c734f3c26cd8f58b3f2c11520e656370af44057815fcb5c2a
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:pypi/deprecated@1.2.14
+
+PackageName: @harbor/report-widgets
+SPDXID: SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0
+PackageVersion: 0.2.0
+PackageSupplier: Organization: Harbor Example Co
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 29f30135242bebd941760bea9fca9fa4f236ec5ee60defa1b8bb0cac810dc54e
+PackageLicenseConcluded: AGPL-3.0-only
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/%40harbor/report-widgets@0.2.0
+
+PackageName: chart.js
+SPDXID: SPDXRef-pkg-npm-chart.js-4.4.1
+PackageVersion: 4.4.1
+PackageSupplier: Organization: Chart.js contributors
+PackageDownloadLocation: NOASSERTION
+FilesAnalyzed: false
+PackageChecksum: SHA256: 2c9bb660d89ec651a5824afcf2ed6db435ae8c261ff4ba042300a002c9f52cde
+PackageLicenseConcluded: MIT
+PackageLicenseDeclared: NOASSERTION
+PackageCopyrightText: NOASSERTION
+ExternalRef: PACKAGE-MANAGER purl pkg:npm/chart.js@4.4.1
+
+Relationship: SPDXRef-DOCUMENT DESCRIBES SPDXRef-pkg-generic-harbor-shop-1.5.0
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-flask-3.0.3
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-flask-limiter-3.7.0
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-requests-2.32.3
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-pyyaml-5.4.1
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-psycopg2-2.9.9
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-harbor-utils-0.10.0
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-pypi-markupsafe-2.1.3
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-npm-react-18.2.0
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-npm-lodash-4.17.21
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-npm-jszip-3.10.1
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-npm-axios-1.7.2
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1
+Relationship: SPDXRef-pkg-generic-harbor-shop-1.5.0 DEPENDS_ON SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1
+Relationship: SPDXRef-pkg-pypi-flask-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-werkzeug-3.0.3
+Relationship: SPDXRef-pkg-pypi-flask-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-jinja2-3.1.2
+Relationship: SPDXRef-pkg-pypi-flask-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-itsdangerous-2.1.2
+Relationship: SPDXRef-pkg-pypi-flask-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-click-8.1.7
+Relationship: SPDXRef-pkg-pypi-flask-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-blinker-1.8.2
+Relationship: SPDXRef-pkg-pypi-werkzeug-3.0.3 DEPENDS_ON SPDXRef-pkg-pypi-markupsafe-2.1.3
+Relationship: SPDXRef-pkg-pypi-jinja2-3.1.2 DEPENDS_ON SPDXRef-pkg-pypi-markupsafe-2.1.3
+Relationship: SPDXRef-pkg-pypi-requests-2.32.3 DEPENDS_ON SPDXRef-pkg-pypi-urllib3-2.2.2
+Relationship: SPDXRef-pkg-pypi-requests-2.32.3 DEPENDS_ON SPDXRef-pkg-pypi-certifi-2024.7.4
+Relationship: SPDXRef-pkg-pypi-requests-2.32.3 DEPENDS_ON SPDXRef-pkg-pypi-idna-3.6
+Relationship: SPDXRef-pkg-pypi-requests-2.32.3 DEPENDS_ON SPDXRef-pkg-pypi-charset-normalizer-3.3.2
+Relationship: SPDXRef-pkg-pypi-harbor-utils-0.10.0 DEPENDS_ON SPDXRef-pkg-pypi-requests-2.32.3
+Relationship: SPDXRef-pkg-pypi-harbor-utils-0.10.0 DEPENDS_ON SPDXRef-pkg-pypi-pyyaml-5.4.1
+Relationship: SPDXRef-pkg-npm-react-18.2.0 DEPENDS_ON SPDXRef-pkg-npm-loose-envify-1.4.0
+Relationship: SPDXRef-pkg-npm-loose-envify-1.4.0 DEPENDS_ON SPDXRef-pkg-npm-js-tokens-4.0.0
+Relationship: SPDXRef-pkg-npm-jszip-3.10.1 DEPENDS_ON SPDXRef-pkg-npm-pako-1.0.11
+Relationship: SPDXRef-pkg-npm-axios-1.7.2 DEPENDS_ON SPDXRef-pkg-npm-follow-redirects-1.15.6
+Relationship: SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1 DEPENDS_ON SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.17.1
+Relationship: SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1 DEPENDS_ON SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.17.1
+Relationship: SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1 DEPENDS_ON SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.17.1
+Relationship: SPDXRef-pkg-pypi-flask-limiter-3.7.0 DEPENDS_ON SPDXRef-pkg-pypi-flask-3.0.3
+Relationship: SPDXRef-pkg-pypi-flask-limiter-3.7.0 DEPENDS_ON SPDXRef-pkg-pypi-limits-3.13.0
+Relationship: SPDXRef-pkg-pypi-limits-3.13.0 DEPENDS_ON SPDXRef-pkg-pypi-deprecated-1.2.14
+Relationship: SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0 DEPENDS_ON SPDXRef-pkg-npm-chart.js-4.4.1
+Relationship: SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0 DEPENDS_ON SPDXRef-pkg-npm-pako-1.0.11

@@ -1,0 +1,636 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<bom xmlns="http://cyclonedx.org/schema/bom/1.6" serialNumber="urn:uuid:e7b014db-0809-5467-939f-5a0320f6641e" version="1">
+  <metadata>
+    <timestamp>2026-05-11T09:30:00Z</timestamp>
+    <tools>
+      <components>
+        <component type="application">
+          <name>sbom-diff</name>
+          <version>0.1.0</version>
+        </component>
+      </components>
+    </tools>
+    <authors>
+      <author>
+        <name>Harbor Example Co Build Team</name>
+      </author>
+    </authors>
+    <component type="application" bom-ref="pkg:generic/harbor-shop@1.5.0">
+      <supplier>
+        <name>Harbor Example Co</name>
+      </supplier>
+      <name>harbor-shop</name>
+      <version>1.5.0</version>
+      <licenses>
+        <license>
+          <id>LicenseRef-Harbor-Proprietary</id>
+        </license>
+      </licenses>
+      <purl>pkg:generic/harbor-shop@1.5.0</purl>
+    </component>
+  </metadata>
+  <components>
+    <component type="library" bom-ref="pkg:pypi/flask@3.0.3">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>flask</name>
+      <version>3.0.3</version>
+      <hashes>
+        <hash alg="SHA-256">ac67ca4d29df6a66cf737f8a6db50bb11717f51405cebde32bfe41c9b9b8398e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/flask@3.0.3</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/werkzeug@3.0.3">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>werkzeug</name>
+      <version>3.0.3</version>
+      <hashes>
+        <hash alg="SHA-256">9c47f6f733f4449eeb630624e2653e04d28e2e41863b14ac2a515558c7402ce0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/werkzeug@3.0.3</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/jinja2@3.1.2">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>jinja2</name>
+      <version>3.1.2</version>
+      <hashes>
+        <hash alg="SHA-256">27cd6e71a078a6b92e4bb2639f5aca08022f21a25827b52091dbad9cbb2d16b8</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/jinja2@3.1.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/markupsafe@2.1.3">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>markupsafe</name>
+      <version>2.1.3</version>
+      <hashes>
+        <hash alg="SHA-256">73781d29d9fa46d8809a3ed5ca5bd01c07d08fd58efa1ab9f1198eb24292887e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/markupsafe@2.1.3</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/itsdangerous@2.1.2">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>itsdangerous</name>
+      <version>2.1.2</version>
+      <hashes>
+        <hash alg="SHA-256">110cde7a16ae673da7b36bccd244b4f30391b37363f894f243875e570e4ef2cb</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/itsdangerous@2.1.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/click@8.1.7">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>click</name>
+      <version>8.1.7</version>
+      <hashes>
+        <hash alg="SHA-256">7147a450b3716c4be76d797eddbefae0e1fbfc71a34bdd0dddfc03f38d14da53</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/click@8.1.7</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/requests@2.32.3">
+      <supplier>
+        <name>Python Software Foundation</name>
+      </supplier>
+      <name>requests</name>
+      <version>2.32.3</version>
+      <hashes>
+        <hash alg="SHA-256">a3cde83c083efc08b0096bf81da463eb3547ab4cf1871aed342d77ee45678889</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/requests@2.32.3</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/urllib3@2.2.2">
+      <supplier>
+        <name>urllib3 maintainers</name>
+      </supplier>
+      <name>urllib3</name>
+      <version>2.2.2</version>
+      <hashes>
+        <hash alg="SHA-256">965092a726ab8a06924d7888a824b385467096491e191b586137e8e3d62cec68</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/urllib3@2.2.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/certifi@2024.7.4">
+      <supplier>
+        <name>certifi maintainers</name>
+      </supplier>
+      <name>certifi</name>
+      <version>2024.7.4</version>
+      <hashes>
+        <hash alg="SHA-256">7ff4079958bf5a0e0f60f3c81bddecc06ff914476981f1a13907b3c00b0be696</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MPL-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/certifi@2024.7.4</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/idna@3.6">
+      <supplier>
+        <name>idna maintainers</name>
+      </supplier>
+      <name>idna</name>
+      <version>3.6</version>
+      <hashes>
+        <hash alg="SHA-256">55661ee46c239d203b60dd7c832c5fa2228732f2c3fba2bf67ebd8f595bea0b0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BSD-3-Clause</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/idna@3.6</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/pyyaml@5.4.1">
+      <supplier>
+        <name>The YAML Project</name>
+      </supplier>
+      <name>pyyaml</name>
+      <version>5.4.1</version>
+      <hashes>
+        <hash alg="SHA-256">776921354f4254c347b9866dcf323393a206c442524dd2443eb1462a31628eb9</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/pyyaml@5.4.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/psycopg2@2.9.9">
+      <supplier>
+        <name>psycopg maintainers</name>
+      </supplier>
+      <name>psycopg2</name>
+      <version>2.9.9</version>
+      <hashes>
+        <hash alg="SHA-256">d55212a8355f0609bc015f57030503eebf10ecde0ecafc79f304f7cbfa4652c1</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>LGPL-3.0-or-later</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/psycopg2@2.9.9</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/harbor-utils@0.10.0">
+      <supplier>
+        <name>Harbor Example Co</name>
+      </supplier>
+      <name>harbor-utils</name>
+      <version>0.10.0</version>
+      <hashes>
+        <hash alg="SHA-256">45a27aeff142a3cd0ad1d9ff3827e373db25b6b1c871bbb39c5bb84d3aa88d3f</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>BUSL-1.1</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/harbor-utils@0.10.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/react@18.2.0">
+      <supplier>
+        <name>Meta</name>
+      </supplier>
+      <name>react</name>
+      <version>18.2.0</version>
+      <hashes>
+        <hash alg="SHA-256">5a15b3ceb93dad2e9689c4c64a4be30ab44f4db31d18f994a5fbf7d51c12f907</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/react@18.2.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/loose-envify@1.4.0">
+      <name>loose-envify</name>
+      <version>1.4.0</version>
+      <hashes>
+        <hash alg="SHA-256">c8ece6852abbaaedec273a2843fb9992d4e85f7e48fcfb3409b6c267d36a24e0</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/loose-envify@1.4.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/js-tokens@4.0.0">
+      <name>js-tokens</name>
+      <version>4.0.0</version>
+      <hashes>
+        <hash alg="SHA-256">0e4f05d26010299a7aaa3e12018195eceb1d3deb04bf19f761ad9a05be3fdc60</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/js-tokens@4.0.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/lodash@4.17.21">
+      <supplier>
+        <name>OpenJS Foundation</name>
+      </supplier>
+      <name>lodash</name>
+      <version>4.17.21</version>
+      <hashes>
+        <hash alg="SHA-256">85bf94dccc3303c7b2736e20743c2fb12b4230e49da1dc261dafe6501cb9ae7f</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/lodash@4.17.21</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/jszip@3.10.1">
+      <supplier>
+        <name>jszip maintainers</name>
+      </supplier>
+      <name>jszip</name>
+      <version>3.10.1</version>
+      <hashes>
+        <hash alg="SHA-256">c965ccd351962cb1ca9bb1d1af337ee3e910dd0c0a047346b4296f0d3da3812c</hash>
+      </hashes>
+      <licenses>
+        <expression>MIT OR GPL-3.0-or-later</expression>
+      </licenses>
+      <purl>pkg:npm/jszip@3.10.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/pako@1.0.11">
+      <supplier>
+        <name>pako maintainers</name>
+      </supplier>
+      <name>pako</name>
+      <version>1.0.11</version>
+      <hashes>
+        <hash alg="SHA-256">abd2f783ed47009d4a5b140d18ba5063faac77e610765912755e64eeb4f1fc1b</hash>
+      </hashes>
+      <licenses>
+        <expression>MIT AND Zlib</expression>
+      </licenses>
+      <purl>pkg:npm/pako@1.0.11</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/axios@1.7.2">
+      <supplier>
+        <name>axios maintainers</name>
+      </supplier>
+      <name>axios</name>
+      <version>1.7.2</version>
+      <hashes>
+        <hash alg="SHA-256">78b9ddd2bb8b05e19b539d45a6b4c852a667e919f77fe5158fd46fa894a64473</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/axios@1.7.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/follow-redirects@1.15.6">
+      <name>follow-redirects</name>
+      <version>1.15.6</version>
+      <hashes>
+        <hash alg="SHA-256">ed32b0ba2df95357ea44f3131bf85a6db2c4f6159a26db6c352ece793c1956f7</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/follow-redirects@1.15.6</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1">
+      <supplier>
+        <name>The Apache Software Foundation</name>
+      </supplier>
+      <name>log4j-core</name>
+      <version>2.17.1</version>
+      <hashes>
+        <hash alg="SHA-256">2e349c3b733547ca69b200edb1a46e95fe6bfe5a5adbe599648fdc8293fa08b5</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1">
+      <supplier>
+        <name>The Apache Software Foundation</name>
+      </supplier>
+      <name>log4j-api</name>
+      <version>2.17.1</version>
+      <hashes>
+        <hash alg="SHA-256">f6ca4d43edbc8522aa69076dbdc6392a688c9f5e89530d5256b18f72771ef6f5</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1">
+      <supplier>
+        <name>FasterXML</name>
+      </supplier>
+      <name>jackson-databind</name>
+      <version>2.17.1</version>
+      <hashes>
+        <hash alg="SHA-256">6018f9f30e5f79ce841df54c0fb671a413d11e0f12c520d8e6afaa9e879bc077</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1">
+      <supplier>
+        <name>FasterXML</name>
+      </supplier>
+      <name>jackson-core</name>
+      <version>2.17.1</version>
+      <hashes>
+        <hash alg="SHA-256">5eba1f8038ff8ae9c07705b2ebf814b4c09fb679d9c2845909d93d9ff03aa801</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1">
+      <supplier>
+        <name>FasterXML</name>
+      </supplier>
+      <name>jackson-annotations</name>
+      <version>2.17.1</version>
+      <hashes>
+        <hash alg="SHA-256">2f49911c59d30840b9f1c3dadd8d588302ad937e972d8f70bf6c80d965012e42</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>Apache-2.0</id>
+        </license>
+      </licenses>
+      <purl>pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/blinker@1.8.2">
+      <supplier>
+        <name>Pallets</name>
+      </supplier>
+      <name>blinker</name>
+      <version>1.8.2</version>
+      <hashes>
+        <hash alg="SHA-256">35c046c740ac674071ee1f9095f251f2202de25cd73b32ee8f36dd9137685f90</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/blinker@1.8.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/charset-normalizer@3.3.2">
+      <supplier>
+        <name>charset-normalizer maintainers</name>
+      </supplier>
+      <name>charset-normalizer</name>
+      <version>3.3.2</version>
+      <hashes>
+        <hash alg="SHA-256">ce9ace9b029f240402a5247898318a97c06f7980bcc152352edcb1d4bcb37a30</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/charset-normalizer@3.3.2</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/flask-limiter@3.7.0">
+      <supplier>
+        <name>flask-limiter maintainers</name>
+      </supplier>
+      <name>flask-limiter</name>
+      <version>3.7.0</version>
+      <hashes>
+        <hash alg="SHA-256">25cfc06e01f7ea17aa5379b66f56bc2eb10c149e9dae7db713fe11ec729dd576</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/flask-limiter@3.7.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/limits@3.13.0">
+      <supplier>
+        <name>limits maintainers</name>
+      </supplier>
+      <name>limits</name>
+      <version>3.13.0</version>
+      <hashes>
+        <hash alg="SHA-256">feb3eae3d5e46c7f0c72216a190c9b9801b00934dc1b447e363e2c5a4a7cc368</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/limits@3.13.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:pypi/deprecated@1.2.14">
+      <name>deprecated</name>
+      <version>1.2.14</version>
+      <hashes>
+        <hash alg="SHA-256">eb1449eb78f4cb6c734f3c26cd8f58b3f2c11520e656370af44057815fcb5c2a</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:pypi/deprecated@1.2.14</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/%40harbor/report-widgets@0.2.0">
+      <supplier>
+        <name>Harbor Example Co</name>
+      </supplier>
+      <name>@harbor/report-widgets</name>
+      <version>0.2.0</version>
+      <hashes>
+        <hash alg="SHA-256">29f30135242bebd941760bea9fca9fa4f236ec5ee60defa1b8bb0cac810dc54e</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>AGPL-3.0-only</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/%40harbor/report-widgets@0.2.0</purl>
+    </component>
+    <component type="library" bom-ref="pkg:npm/chart.js@4.4.1">
+      <supplier>
+        <name>Chart.js contributors</name>
+      </supplier>
+      <name>chart.js</name>
+      <version>4.4.1</version>
+      <hashes>
+        <hash alg="SHA-256">2c9bb660d89ec651a5824afcf2ed6db435ae8c261ff4ba042300a002c9f52cde</hash>
+      </hashes>
+      <licenses>
+        <license>
+          <id>MIT</id>
+        </license>
+      </licenses>
+      <purl>pkg:npm/chart.js@4.4.1</purl>
+    </component>
+  </components>
+  <dependencies>
+    <dependency ref="pkg:generic/harbor-shop@1.5.0">
+      <dependency ref="pkg:pypi/flask@3.0.3" />
+      <dependency ref="pkg:pypi/flask-limiter@3.7.0" />
+      <dependency ref="pkg:pypi/requests@2.32.3" />
+      <dependency ref="pkg:pypi/pyyaml@5.4.1" />
+      <dependency ref="pkg:pypi/psycopg2@2.9.9" />
+      <dependency ref="pkg:pypi/harbor-utils@0.10.0" />
+      <dependency ref="pkg:pypi/markupsafe@2.1.3" />
+      <dependency ref="pkg:npm/react@18.2.0" />
+      <dependency ref="pkg:npm/lodash@4.17.21" />
+      <dependency ref="pkg:npm/jszip@3.10.1" />
+      <dependency ref="pkg:npm/axios@1.7.2" />
+      <dependency ref="pkg:npm/%40harbor/report-widgets@0.2.0" />
+      <dependency ref="pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1" />
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1" />
+    </dependency>
+    <dependency ref="pkg:pypi/flask@3.0.3">
+      <dependency ref="pkg:pypi/werkzeug@3.0.3" />
+      <dependency ref="pkg:pypi/jinja2@3.1.2" />
+      <dependency ref="pkg:pypi/itsdangerous@2.1.2" />
+      <dependency ref="pkg:pypi/click@8.1.7" />
+      <dependency ref="pkg:pypi/blinker@1.8.2" />
+    </dependency>
+    <dependency ref="pkg:pypi/werkzeug@3.0.3">
+      <dependency ref="pkg:pypi/markupsafe@2.1.3" />
+    </dependency>
+    <dependency ref="pkg:pypi/jinja2@3.1.2">
+      <dependency ref="pkg:pypi/markupsafe@2.1.3" />
+    </dependency>
+    <dependency ref="pkg:pypi/requests@2.32.3">
+      <dependency ref="pkg:pypi/urllib3@2.2.2" />
+      <dependency ref="pkg:pypi/certifi@2024.7.4" />
+      <dependency ref="pkg:pypi/idna@3.6" />
+      <dependency ref="pkg:pypi/charset-normalizer@3.3.2" />
+    </dependency>
+    <dependency ref="pkg:pypi/harbor-utils@0.10.0">
+      <dependency ref="pkg:pypi/requests@2.32.3" />
+      <dependency ref="pkg:pypi/pyyaml@5.4.1" />
+    </dependency>
+    <dependency ref="pkg:npm/react@18.2.0">
+      <dependency ref="pkg:npm/loose-envify@1.4.0" />
+    </dependency>
+    <dependency ref="pkg:npm/loose-envify@1.4.0">
+      <dependency ref="pkg:npm/js-tokens@4.0.0" />
+    </dependency>
+    <dependency ref="pkg:npm/jszip@3.10.1">
+      <dependency ref="pkg:npm/pako@1.0.11" />
+    </dependency>
+    <dependency ref="pkg:npm/axios@1.7.2">
+      <dependency ref="pkg:npm/follow-redirects@1.15.6" />
+    </dependency>
+    <dependency ref="pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1">
+      <dependency ref="pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1" />
+    </dependency>
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1">
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1" />
+      <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1" />
+    </dependency>
+    <dependency ref="pkg:pypi/flask-limiter@3.7.0">
+      <dependency ref="pkg:pypi/flask@3.0.3" />
+      <dependency ref="pkg:pypi/limits@3.13.0" />
+    </dependency>
+    <dependency ref="pkg:pypi/limits@3.13.0">
+      <dependency ref="pkg:pypi/deprecated@1.2.14" />
+    </dependency>
+    <dependency ref="pkg:npm/%40harbor/report-widgets@0.2.0">
+      <dependency ref="pkg:npm/chart.js@4.4.1" />
+      <dependency ref="pkg:npm/pako@1.0.11" />
+    </dependency>
+    <dependency ref="pkg:pypi/markupsafe@2.1.3" />
+    <dependency ref="pkg:pypi/itsdangerous@2.1.2" />
+    <dependency ref="pkg:pypi/click@8.1.7" />
+    <dependency ref="pkg:pypi/urllib3@2.2.2" />
+    <dependency ref="pkg:pypi/certifi@2024.7.4" />
+    <dependency ref="pkg:pypi/idna@3.6" />
+    <dependency ref="pkg:pypi/pyyaml@5.4.1" />
+    <dependency ref="pkg:pypi/psycopg2@2.9.9" />
+    <dependency ref="pkg:npm/js-tokens@4.0.0" />
+    <dependency ref="pkg:npm/lodash@4.17.21" />
+    <dependency ref="pkg:npm/pako@1.0.11" />
+    <dependency ref="pkg:npm/follow-redirects@1.15.6" />
+    <dependency ref="pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1" />
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1" />
+    <dependency ref="pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1" />
+    <dependency ref="pkg:pypi/blinker@1.8.2" />
+    <dependency ref="pkg:pypi/charset-normalizer@3.3.2" />
+    <dependency ref="pkg:pypi/deprecated@1.2.14" />
+    <dependency ref="pkg:npm/chart.js@4.4.1" />
+  </dependencies>
+</bom>

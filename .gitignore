@@ -1,0 +1,26 @@
+# generated reports (the committed sample lives in docs/)
+out/
+reports/
+*.sarif
+report*.html
+!docs/report.html
+!src/sbom_diff/report_template.html
+
+# notes and handoffs
+notes/
+HANDOFF.md
+task_plan.md
+findings.md
+progress.md
+
+# python caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/

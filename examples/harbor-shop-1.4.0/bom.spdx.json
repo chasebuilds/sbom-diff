@@ -1,0 +1,838 @@
+{
+  "spdxVersion": "SPDX-2.3",
+  "dataLicense": "CC0-1.0",
+  "SPDXID": "SPDXRef-DOCUMENT",
+  "name": "harbor-shop",
+  "documentNamespace": "https://example.com/spdxdocs/harbor-shop-190afb7e-147a-5fbb-84bf-2e8574fb4a46",
+  "creationInfo": {
+    "created": "2026-03-02T15:04:05Z",
+    "creators": [
+      "Tool: sbom-diff-0.1.0"
+    ]
+  },
+  "packages": [
+    {
+      "SPDXID": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "name": "harbor-shop",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LicenseRef-Harbor-Proprietary",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.4.0",
+      "supplier": "Organization: Harbor Example Co",
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:generic/harbor-shop@1.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-flask-2.3.3",
+      "name": "flask",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.3.3",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9c5fdf7935581b4858d82de4edd820c29fb1b06eb1269c13d550ce58ec739ba9"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/flask@2.3.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-werkzeug-2.3.8",
+      "name": "werkzeug",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.3.8",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "514398292fe38e4ee70116fe07433a98f9f2eae546506bebca4868c4340c6eda"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/werkzeug@2.3.8"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-jinja2-3.1.2",
+      "name": "jinja2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.1.2",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "27cd6e71a078a6b92e4bb2639f5aca08022f21a25827b52091dbad9cbb2d16b8"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/jinja2@3.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-markupsafe-2.1.3",
+      "name": "markupsafe",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.1.3",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "73781d29d9fa46d8809a3ed5ca5bd01c07d08fd58efa1ab9f1198eb24292887e"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/markupsafe@2.1.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-itsdangerous-2.1.2",
+      "name": "itsdangerous",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.1.2",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "110cde7a16ae673da7b36bccd244b4f30391b37363f894f243875e570e4ef2cb"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/itsdangerous@2.1.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-click-8.1.7",
+      "name": "click",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "8.1.7",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7147a450b3716c4be76d797eddbefae0e1fbfc71a34bdd0dddfc03f38d14da53"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/click@8.1.7"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-requests-2.31.0",
+      "name": "requests",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.31.0",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "f3d5e9e20f06a16bb35e95541514ed239c9220b9aec3866304a46b7cf1b14923"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/requests@2.31.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-urllib3-1.26.18",
+      "name": "urllib3",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.26.18",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "4be13547ac51ff4ea2e722474950119d57e26e08e8f930795e37faeb9a01a58c"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/urllib3@1.26.18"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-certifi-2024.7.4",
+      "name": "certifi",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MPL-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2024.7.4",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "7ce601ceeed50ea7def843cf3c195df30de76f6f83ed76f9cac43f5fe7e06996"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/certifi@2024.7.4"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-idna-3.6",
+      "name": "idna",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "BSD-3-Clause",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.6",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "55661ee46c239d203b60dd7c832c5fa2228732f2c3fba2bf67ebd8f595bea0b0"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/idna@3.6"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-chardet-5.2.0",
+      "name": "chardet",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-2.1-or-later",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "5.2.0",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "77d128f211452ee0986d020d97e9c5e61ab07c73b99451d73278d7b531a53982"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/chardet@5.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-pyyaml-6.0.1",
+      "name": "pyyaml",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "6.0.1",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5f8178ee26ab32f3555fb574856f354dc34152a4657e3401ef1c152158885cf2"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/pyyaml@6.0.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-psycopg2-2.9.9",
+      "name": "psycopg2",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "LGPL-3.0-or-later",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.9.9",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "d55212a8355f0609bc015f57030503eebf10ecde0ecafc79f304f7cbfa4652c1"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/psycopg2@2.9.9"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-pypi-harbor-utils-0.9.0",
+      "name": "harbor-utils",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "0.9.0",
+      "supplier": "Organization: Harbor Example Co",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "44c5791d54c1b5d59027ce5a73d9ff962adadc4f95b648f53f6ffde29469a895"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:pypi/harbor-utils@0.9.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-react-18.2.0",
+      "name": "react",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "18.2.0",
+      "supplier": "Organization: Meta",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "5a15b3ceb93dad2e9689c4c64a4be30ab44f4db31d18f994a5fbf7d51c12f907"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/react@18.2.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-loose-envify-1.4.0",
+      "name": "loose-envify",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.4.0",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c8ece6852abbaaedec273a2843fb9992d4e85f7e48fcfb3409b6c267d36a24e0"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/loose-envify@1.4.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-js-tokens-4.0.0",
+      "name": "js-tokens",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "4.0.0",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "0e4f05d26010299a7aaa3e12018195eceb1d3deb04bf19f761ad9a05be3fdc60"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/js-tokens@4.0.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-lodash-4.17.20",
+      "name": "lodash",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "4.17.20",
+      "supplier": "Organization: OpenJS Foundation",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "a10f46bab360ce7365b7838a2db8ca333a2d90e7b1a59a62aa5e9cbacac19d02"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/lodash@4.17.20"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-jszip-3.10.1",
+      "name": "jszip",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT OR GPL-3.0-or-later",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "3.10.1",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "c965ccd351962cb1ca9bb1d1af337ee3e910dd0c0a047346b4296f0d3da3812c"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/jszip@3.10.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-pako-1.0.11",
+      "name": "pako",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT AND Zlib",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.0.11",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "abd2f783ed47009d4a5b140d18ba5063faac77e610765912755e64eeb4f1fc1b"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/pako@1.0.11"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-axios-1.6.0",
+      "name": "axios",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.6.0",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "83cec6a0e79cbfdc3db9692bbe256e2d48441c56ba863f9425f056363561530a"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/axios@1.6.0"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-npm-follow-redirects-1.15.3",
+      "name": "follow-redirects",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "MIT",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "1.15.3",
+      "supplier": "NOASSERTION",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "9e9336f229b1794d990284c130c1295bf8e799f209d0ed2cd876020b98c335bb"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:npm/follow-redirects@1.15.3"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.14.1",
+      "name": "log4j-core",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.14.1",
+      "supplier": "Organization: The Apache Software Foundation",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "27620e88ddaca143c3d3d5b04a39d9d5eee5a030bdec0a03ef793e97753d5f2f"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-core@2.14.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.14.1",
+      "name": "log4j-api",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.14.1",
+      "supplier": "Organization: The Apache Software Foundation",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "41e197c52f08be0f9063991814dcc86a6a527e371d4f2f99c495e3fe1dc6dd12"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/org.apache.logging.log4j/log4j-api@2.14.1"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.15.2",
+      "name": "jackson-databind",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.15.2",
+      "supplier": "Organization: FasterXML",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "232350bee948ffe7f809c929773d971c2e052f208048add0a0d0bae7f62af523"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.15.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.15.2",
+      "name": "jackson-core",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.15.2",
+      "supplier": "Organization: FasterXML",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "2c2473a5818cf3ba963d0d00733f732f04448a101253937fb26045ee1c6eabf2"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.15.2"
+        }
+      ]
+    },
+    {
+      "SPDXID": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.15.2",
+      "name": "jackson-annotations",
+      "downloadLocation": "NOASSERTION",
+      "filesAnalyzed": false,
+      "licenseConcluded": "Apache-2.0",
+      "licenseDeclared": "NOASSERTION",
+      "copyrightText": "NOASSERTION",
+      "versionInfo": "2.15.2",
+      "supplier": "Organization: FasterXML",
+      "checksums": [
+        {
+          "algorithm": "SHA256",
+          "checksumValue": "6326a92bac1927008a1d57a4acf32c47c646bbf5a013a33db94eb9a45f3fdec3"
+        }
+      ],
+      "externalRefs": [
+        {
+          "referenceCategory": "PACKAGE-MANAGER",
+          "referenceType": "purl",
+          "referenceLocator": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.15.2"
+        }
+      ]
+    }
+  ],
+  "relationships": [
+    {
+      "spdxElementId": "SPDXRef-DOCUMENT",
+      "relationshipType": "DESCRIBES",
+      "relatedSpdxElement": "SPDXRef-pkg-generic-harbor-shop-1.4.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-flask-2.3.3"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-requests-2.31.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-pyyaml-6.0.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-psycopg2-2.9.9"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-harbor-utils-0.9.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-react-18.2.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-lodash-4.17.20"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-jszip-3.10.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-axios-1.6.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.14.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-generic-harbor-shop-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.15.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-flask-2.3.3",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-werkzeug-2.3.8"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-flask-2.3.3",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-jinja2-3.1.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-flask-2.3.3",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-itsdangerous-2.1.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-flask-2.3.3",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-click-8.1.7"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-werkzeug-2.3.8",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-markupsafe-2.1.3"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-jinja2-3.1.2",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-markupsafe-2.1.3"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-requests-2.31.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-urllib3-1.26.18"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-requests-2.31.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-certifi-2024.7.4"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-requests-2.31.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-idna-3.6"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-requests-2.31.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-chardet-5.2.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-harbor-utils-0.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-requests-2.31.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-pypi-harbor-utils-0.9.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-pypi-pyyaml-6.0.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-npm-react-18.2.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-loose-envify-1.4.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-npm-loose-envify-1.4.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-js-tokens-4.0.0"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-npm-jszip-3.10.1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-pako-1.0.11"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-npm-axios-1.6.0",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-npm-follow-redirects-1.15.3"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.14.1",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.14.1"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.15.2",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.15.2"
+    },
+    {
+      "spdxElementId": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.15.2",
+      "relationshipType": "DEPENDS_ON",
+      "relatedSpdxElement": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.15.2"
+    }
+  ]
+}

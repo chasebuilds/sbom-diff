@@ -1,0 +1,465 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="generator" content="sbom-diff">
+<title>harbor-shop 1.4.0 to 1.5.0</title>
+<style>
+:root {
+  --wall: #cdb9a3; --wall-2: #e9ddcf; --wood: #6b4a33; --wood-2: #8a6447; --floor: #b89a80; --glow: #fff6e6; --leaf: #6f7f52; --sofa-1: #4a3a30; --sofa-2: #2c221c;
+  --crate: #b98b5e; --crate-2: #9a6f47;
+  --ink: #2a2019; --ink-2: rgba(42, 32, 25, .62); --ink-3: rgba(42, 32, 25, .38);
+  --glass: rgba(255, 250, 244, .20); --glass-edge: rgba(255, 255, 255, .55); --card: rgba(255, 252, 248, .52); --card-hi: rgba(255, 255, 255, .78); --solidcard: rgba(255, 252, 248, .82);
+  --shadow: rgba(70, 40, 20, .22);
+  --me: #e2583a; --good: #1f9a72; --good-bg: rgba(31, 154, 114, .14); --bad: #c8452c; --bad-bg: rgba(226, 88, 58, .14); --warn: #a8670f; --warn-bg: rgba(200, 130, 20, .15);
+  --info: #3d6f8f; --info-bg: rgba(61, 111, 143, .14);
+  --solid: #2a2019; --solid-fg: #fbf5ee; --orb-hi: #fff; --orb-lo: #3f6532;
+  --f-ui: "Onest", "Segoe UI", system-ui, sans-serif; --f-num: "Geist Mono", ui-monospace, "Cascadia Mono", Consolas, monospace;
+  --r-lg: 28px; --r-md: 18px; --r-pill: 999px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --wall: #2a1f19; --wall-2: #3b2c22; --wood: #1d140e; --wood-2: #33241a; --floor: #241a14; --glow: #ffb867; --leaf: #2f3a24; --crate: #4a3626; --crate-2: #3a2a1d;
+  --ink: #f6ece2; --ink-2: rgba(246, 236, 226, .66); --ink-3: rgba(246, 236, 226, .38);
+  --glass: rgba(34, 24, 18, .32); --glass-edge: rgba(255, 255, 255, .14); --card: rgba(48, 36, 28, .55); --card-hi: rgba(70, 54, 42, .75); --solidcard: rgba(40, 30, 23, .88);
+  --shadow: rgba(0, 0, 0, .45); --me: #ff7a55; --good: #4fd1a1; --good-bg: rgba(79, 209, 161, .14); --bad: #ff8a6a; --bad-bg: rgba(255, 122, 85, .16); --warn: #f0b45a; --warn-bg: rgba(240, 180, 90, .15);
+  --info: #8cc4e6; --info-bg: rgba(140, 196, 230, .14);
+  --solid: #f6ece2; --solid-fg: #2a2019; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --wall: #2a1f19; --wall-2: #3b2c22; --wood: #1d140e; --wood-2: #33241a; --floor: #241a14; --glow: #ffb867; --leaf: #2f3a24; --crate: #4a3626; --crate-2: #3a2a1d;
+  --ink: #f6ece2; --ink-2: rgba(246, 236, 226, .66); --ink-3: rgba(246, 236, 226, .38);
+  --glass: rgba(34, 24, 18, .32); --glass-edge: rgba(255, 255, 255, .14); --card: rgba(48, 36, 28, .55); --card-hi: rgba(70, 54, 42, .75); --solidcard: rgba(40, 30, 23, .88);
+  --shadow: rgba(0, 0, 0, .45); --me: #ff7a55; --good: #4fd1a1; --good-bg: rgba(79, 209, 161, .14); --bad: #ff8a6a; --bad-bg: rgba(255, 122, 85, .16); --warn: #f0b45a; --warn-bg: rgba(240, 180, 90, .15);
+  --info: #8cc4e6; --info-bg: rgba(140, 196, 230, .14);
+  --solid: #f6ece2; --solid-fg: #2a2019; color-scheme: dark }
+
+* { box-sizing: border-box }
+html, body { min-height: 100%; margin: 0 }
+body { background: var(--wall); color: var(--ink); font-family: var(--f-ui); font-size: 14px; line-height: 1.5; -webkit-font-smoothing: antialiased }
+.num { font-family: var(--f-num); font-variant-numeric: tabular-nums; letter-spacing: -.02em }
+code { font-family: var(--f-num); font-size: 12px }
+
+.room { position: fixed; inset: 0; z-index: 0; overflow: hidden;
+  background: radial-gradient(60% 50% at 78% 18%, var(--glow), transparent 70%), linear-gradient(180deg, var(--wall-2) 0%, var(--wall) 62%, var(--floor) 62.2%, var(--floor) 100%) }
+.room i { position: absolute; display: block }
+.room .panel { left: 0; top: 0; width: 13%; height: 70%; background: repeating-linear-gradient(90deg, var(--wood) 0 18px, var(--wood-2) 18px 22px) }
+.room .shelf { right: 6%; top: 8%; width: 30%; height: 46%; border-radius: 6px; background: linear-gradient(180deg, var(--wood-2), var(--wood)); box-shadow: inset 0 -14px 0 rgba(0,0,0,.18) }
+.room .window { right: 9%; top: 11%; width: 24%; height: 34%; border-radius: 4px; background: linear-gradient(160deg, var(--glow), var(--wall-2)); opacity: .9 }
+.room .lamp { left: 26%; top: 18%; width: 160px; height: 160px; border-radius: 50%; background: radial-gradient(circle, var(--glow) 0%, transparent 65%) }
+.room .plant { right: 2%; bottom: 14%; width: 120px; height: 240px; border-radius: 60px 60px 20px 20px; background: radial-gradient(ellipse at 50% 30%, var(--leaf), transparent 70%) }
+.room .table { left: 40%; bottom: 4%; width: 26%; height: 9%; border-radius: 50%; background: radial-gradient(ellipse, var(--wood-2), var(--wood) 70%, transparent 72%) }
+/* Subject object: a stack of shipping crates, one per release (a bill of materials is a packing list) */
+.room .crate { border-radius: 6px; background: linear-gradient(180deg, var(--crate), var(--crate-2));
+  box-shadow: inset 0 0 0 4px rgba(0,0,0,.10), inset 0 50% 0 -48% rgba(0,0,0,.12) }
+.room .crate::after { content: ""; position: absolute; inset: 0; background: linear-gradient(45deg, transparent 47%, rgba(0,0,0,.16) 48% 52%, transparent 53%) }
+.room .c1 { left: 2%; bottom: 7%; width: 15%; height: 17% }
+.room .c2 { left: 17.5%; bottom: 7%; width: 12%; height: 13% }
+.room .c3 { left: 5%; bottom: 24.4%; width: 11%; height: 12% }
+.room .label { left: 6.5%; bottom: 13%; width: 6%; height: 5%; border-radius: 3px; background: var(--glow); opacity: .85 }
+
+.glass { background: var(--glass); -webkit-backdrop-filter: blur(26px) saturate(150%); backdrop-filter: blur(26px) saturate(150%);
+  border: 1px solid var(--glass-edge); box-shadow: inset 0 1px 0 var(--glass-edge), 0 24px 60px -20px var(--shadow) }
+.card { background: var(--card); border: 1px solid var(--glass-edge); border-radius: var(--r-md); box-shadow: inset 0 1px 0 var(--glass-edge);
+  transition: transform .25s cubic-bezier(.2,.8,.2,1), background .25s }
+.card.lift:hover { transform: translateY(-4px); background: var(--card-hi) }
+.card.solid-read { background: var(--solidcard) }
+
+.app { position: relative; z-index: 1; max-width: 1180px; margin: 0 auto; display: flex; flex-direction: column; gap: 14px;
+  padding-block: 18px 110px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)) }
+.bar { display: flex; align-items: center; gap: 12px; padding: 7px 8px; border-radius: var(--r-pill) }
+.who { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 13px; white-space: nowrap }
+.who b { width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; background: var(--solid); color: var(--solid-fg); font-size: 11px; letter-spacing: .04em }
+.mid { flex: 1; min-width: 0; display: flex; align-items: center; gap: 8px; max-width: 520px; margin: 0 auto; padding: 7px 14px; border-radius: var(--r-pill); background: var(--card); font-size: 13px; color: var(--ink-2); overflow: hidden; white-space: nowrap; text-overflow: ellipsis }
+.mid .orb { flex: none; width: 14px; height: 14px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, var(--orb-hi), var(--me) 55%, var(--orb-lo)) }
+.chip { font-size: 12px; padding: 6px 12px; border-radius: var(--r-pill); background: var(--card); white-space: nowrap; color: var(--ink-2) }
+
+.stage { border-radius: var(--r-lg); padding: clamp(18px, 3vw, 30px); min-height: 60vh }
+.head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 20px }
+h1 { margin: 0; font-size: clamp(24px, 3.4vw, 32px); font-weight: 600; letter-spacing: -.025em; text-wrap: balance; overflow-wrap: anywhere }
+.sub { margin: 4px 0 0; color: var(--ink-2); max-width: 70ch }
+.tag { font-family: var(--f-num); font-size: 11px; padding: 7px 12px; border-radius: var(--r-pill); background: var(--solid); color: var(--solid-fg); white-space: nowrap }
+.view { animation: unfrost .45s cubic-bezier(.2,.8,.2,1) both; display: flex; flex-direction: column; gap: 14px }
+.view.first { animation: none }
+@keyframes unfrost { from { filter: blur(14px); opacity: .25; transform: scale(.985) } to { filter: none; opacity: 1; transform: none } }
+
+.tiles { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px }
+.tile { padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0 }
+.tile .lbl { font-size: 12px; color: var(--ink-2); display: flex; align-items: center; gap: 6px }
+.tile .big { font-size: 30px; font-weight: 500 }
+.tile .big small { font-size: 16px; opacity: .5 }
+.tile.solid { background: var(--solid); color: var(--solid-fg); border-color: transparent }
+.tile.solid .lbl, .tile.solid .note { color: inherit; opacity: .75 }
+.note { font-size: 12px; color: var(--ink-2) }
+.pill { display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 600; padding: 2px 8px; border-radius: var(--r-pill); width: fit-content; white-space: nowrap }
+.pill.good { background: var(--good-bg); color: var(--good) }
+.pill.bad { background: var(--bad-bg); color: var(--bad) }
+.pill.warn { background: var(--warn-bg); color: var(--warn) }
+.pill.info { background: var(--info-bg); color: var(--info) }
+.pill.flat { background: var(--card); color: var(--ink-2) }
+
+.grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 14px }
+.panel-card { padding: 18px 20px; min-width: 0 }
+.panel-card h2 { margin: 0 0 8px; font-size: 15px; font-weight: 600; display: flex; align-items: center; gap: 6px; flex-wrap: wrap }
+.panel-card p { margin: 0 0 10px; max-width: 70ch }
+.panel-card p:last-child { margin-bottom: 0 }
+.row-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 14px }
+.row-head h2 { margin: 0 }
+.legend { display: flex; gap: 14px; font-size: 12px; color: var(--ink-2); flex-wrap: wrap }
+.legend span { display: inline-flex; align-items: center; gap: 6px }
+.legend .sw { width: 14px; height: 8px; border-radius: 3px; background: var(--c) }
+.legend .tk { width: 2px; height: 12px; border-radius: 1px; background: var(--ink) }
+
+.fc { display: grid; grid-template-columns: minmax(130px, 230px) minmax(0, 1fr) auto; column-gap: 14px; row-gap: 4px; align-items: center }
+.fc .row { display: contents }
+.fc .name { font-size: 13px; padding: 4px 0; min-width: 0 }
+.fc .name small { display: block; font-size: 11px; color: var(--ink-3) }
+.fc .row:hover .name, .fc .row:focus-visible .name { color: var(--me) }
+.fc .row:focus-visible { outline: none }
+.ftrack { position: relative; height: 26px; border-radius: 6px }
+.fc .row:hover .ftrack, .fc .row:focus-visible .ftrack { background: var(--card) }
+.ftrack::before { content: ""; position: absolute; inset: 11px 0 auto; height: 4px; background: var(--ink-3); opacity: .25; border-radius: 4px }
+.ftrack .fill { position: absolute; left: 0; top: 7px; height: 12px; border-radius: 0 4px 4px 0; background: var(--c) }
+.ftrack .base { position: absolute; top: 2px; width: 3px; height: 22px; margin-left: -1.5px; border-radius: 2px; background: var(--ink); box-shadow: 0 0 0 2px var(--card-hi) }
+.fc .val { font-size: 12px; white-space: nowrap; text-align: right }
+.axis { position: relative; height: 16px; font-size: 10.5px; color: var(--ink-3); margin-top: 4px }
+.axis span { position: absolute; transform: translateX(-50%) }
+
+table { width: 100%; border-collapse: collapse; font-size: 13px }
+th { text-align: left; font-weight: 500; color: var(--ink-2); font-size: 12px; padding: 0 10px 10px; white-space: nowrap }
+td { padding: 9px 10px; border-top: 1px solid var(--glass-edge); vertical-align: top; overflow-wrap: anywhere }
+tbody tr:hover td { background: var(--card) }
+td.n, th.n { text-align: right; white-space: nowrap }
+td.num { white-space: nowrap; overflow-wrap: normal }
+.scroll { overflow-x: auto }
+.scroll table { min-width: 560px }
+td .path { display: block; font-size: 11.5px; color: var(--ink-2); margin-top: 2px }
+.hint { font-size: 11.5px; color: var(--ink-3); margin-top: 12px }
+.empty { padding: 18px; text-align: center; color: var(--ink-2) }
+
+/* Filters */
+.filters { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 12px }
+.fbtn { font: inherit; font-size: 12px; font-weight: 500; color: var(--ink-2); background: var(--card); border: 1px solid var(--glass-edge); padding: 5px 11px; border-radius: var(--r-pill); cursor: pointer }
+.fbtn[aria-pressed="true"] { background: var(--solid); color: var(--solid-fg); border-color: transparent }
+.fbtn .num { opacity: .7; margin-left: 4px }
+.search { font: inherit; font-size: 13px; color: var(--ink); background: var(--card-hi); border: 1px solid var(--glass-edge); border-radius: var(--r-pill); padding: 6px 14px; min-width: 0; flex: 1 1 180px; max-width: 280px }
+.search::placeholder { color: var(--ink-3) }
+
+/* Tree */
+.tree, .tree ul { list-style: none; margin: 0; padding-left: 18px }
+.tree { padding-left: 0; font-size: 13px }
+.tree li { position: relative; padding: 1px 0 }
+.tree ul { border-left: 1px dashed var(--ink-3); margin-left: 6px }
+.tree summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 6px }
+.tree summary::-webkit-details-marker { display: none }
+.tree summary::before { content: "+"; font-family: var(--f-num); width: 14px; color: var(--ink-3) }
+.tree details[open] > summary::before { content: "-" }
+.tree .leaf { display: inline-flex; align-items: center; gap: 6px; padding-left: 20px }
+.node { padding: 1px 8px; border-radius: var(--r-pill) }
+.node.st-added { background: var(--bad-bg); color: var(--bad); font-weight: 600 }
+.node.st-upgraded, .node.st-version_changed { background: var(--good-bg); color: var(--good) }
+.node.st-hash_changed, .node.st-downgraded { background: var(--bad); color: #fff; font-weight: 600 }
+.node.st-license_changed { background: var(--warn-bg); color: var(--warn) }
+.node.onpath { box-shadow: inset 0 0 0 1.5px var(--me) }
+.node.dup { opacity: .55 }
+
+/* Score ring */
+.ring { --p: 0; width: 120px; height: 120px; border-radius: 50%; display: grid; place-items: center;
+  background: conic-gradient(var(--c, var(--good)) calc(var(--p) * 1%), var(--card) 0) }
+.ring > span { width: 92px; height: 92px; border-radius: 50%; background: var(--solidcard); display: grid; place-items: center; font-size: 26px; font-weight: 500 }
+.scorecard { display: flex; gap: 18px; align-items: center; flex-wrap: wrap }
+.scorecard > div:last-child { flex: 1 1 200px; min-width: 0 }
+.scroll table.narrow { min-width: 360px }
+
+[data-tip], [data-f] { cursor: help }
+.i { flex: none; display: inline-grid; place-items: center; width: 15px; height: 15px; border-radius: 50%; font-size: 10px; font-weight: 700; line-height: 1;
+  border: 1px solid currentColor; opacity: .7; font-family: var(--f-ui) }
+.i:hover, .i:focus-visible { opacity: 1 }
+.tip { position: fixed; z-index: 30; left: 0; top: 0; max-width: min(320px, calc(100vw - 24px)); padding: 11px 13px; border-radius: 14px;
+  background: var(--solid); color: var(--solid-fg); font-size: 12.5px; line-height: 1.5; box-shadow: 0 14px 34px -10px var(--shadow);
+  pointer-events: none; opacity: 0; transform: translateY(4px); transition: opacity .15s, transform .15s }
+.tip.on { opacity: 1; transform: none }
+.tip .t { display: block; font-weight: 600; margin-bottom: 3px }
+.tip .r { display: flex; justify-content: space-between; gap: 14px }
+.tip .v { font-family: var(--f-num); font-variant-numeric: tabular-nums }
+.tip hr { border: 0; border-top: 1px solid currentColor; opacity: .2; margin: 7px 0 }
+
+.dock { position: fixed; z-index: 5; left: 50%; transform: translateX(-50%); bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+  display: flex; gap: 4px; padding: 6px; border-radius: var(--r-pill); max-width: calc(100vw - 24px); overflow-x: auto }
+.dock button { font: inherit; font-size: 13px; font-weight: 500; color: var(--ink-2); background: transparent; border: 0; padding: 9px 15px; border-radius: var(--r-pill); cursor: pointer; transition: background .2s, color .2s; white-space: nowrap }
+.dock button:hover { color: var(--ink) }
+.dock button[aria-current="page"] { background: var(--card-hi); color: var(--ink); box-shadow: 0 4px 14px -6px var(--shadow) }
+button:focus-visible, [tabindex]:focus-visible, summary:focus-visible, input:focus-visible { outline: 2px solid var(--me); outline-offset: 2px }
+
+@media (prefers-reduced-motion: reduce) { .view { animation: none } .card, .tip { transition: none } }
+@media (max-width: 860px) { .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) } .bar .chip { display: none } }
+@media (max-width: 520px) {
+  .who span { display: none }
+  .fc { grid-template-columns: minmax(0, 1fr) auto }
+  .fc .name { grid-column: 1 / -1; margin-top: 6px }
+  .tile .big { font-size: 24px }
+  .dock button { padding: 9px 11px; font-size: 12.5px }
+}
+</style>
+</head>
+<body>
+<div class="room" aria-hidden="true"><i class="panel"></i><i class="shelf"></i><i class="window"></i><i class="lamp"></i><i class="crate c1"></i><i class="crate c2"></i><i class="crate c3"></i><i class="label"></i><i class="plant"></i><i class="table"></i></div>
+
+<div class="app">
+  <header class="bar glass">
+    <div class="who" data-tip="who" tabindex="0"><b>SD</b><span>sbom-diff</span></div>
+    <div class="mid" id="mid"><span class="orb" aria-hidden="true"></span><span id="midtext"></span></div>
+    <span class="chip" data-tip="data" tabindex="0" id="chip"></span>
+  </header>
+  <main class="stage glass" id="stage"></main>
+</div>
+
+<nav class="dock glass" aria-label="Views">
+  <button type="button" data-view="overview">Overview</button>
+  <button type="button" data-view="changes">Changes</button>
+  <button type="button" data-view="tree">Tree</button>
+  <button type="button" data-view="licenses">Licenses</button>
+  <button type="button" data-view="quality">Quality</button>
+</nav>
+
+<div class="tip" id="tip" role="tooltip"></div>
+
+<script id="data" type="application/json">{"version": "0.1.0", "old": {"source": "examples/harbor-shop-1.4.0/bom.cdx.json", "format": "cyclonedx-json", "spec_version": "1.6", "name": "harbor-shop", "root": "harbor-shop@1.4.0", "components": 28, "timestamp": "2026-03-02T15:04:05Z"}, "new": {"source": "examples/harbor-shop-1.5.0/bom.spdx.json", "format": "spdx-json", "spec_version": "2.3", "name": "harbor-shop", "root": "harbor-shop@1.5.0", "components": 34, "timestamp": "2026-05-11T09:30:00Z"}, "counts": {"added": 7, "added:transitive": 5, "depth_changed": 1, "downgraded": 1, "hash_changed": 1, "license_changed": 1, "removed": 1, "upgraded": 13, "upgraded:major": 3, "upgraded:minor": 8, "upgraded:patch": 2}, "changes": [{"kind": "hash_changed", "key": "pkg:pypi/certifi", "name": "certifi", "old_version": "2024.7.4", "new_version": "2024.7.4", "detail": "SHA-256 differs for the same version", "transitive": false, "purl": "pkg:pypi/certifi@2024.7.4", "ecosystem": "pypi", "severity": "high", "msg": "certifi 2024.7.4: SHA-256 differs for the same version"}, {"kind": "downgraded", "key": "pkg:pypi/pyyaml", "name": "pyyaml", "old_version": "6.0.1", "new_version": "5.4.1", "transitive": false, "purl": "pkg:pypi/pyyaml@5.4.1", "ecosystem": "pypi", "severity": "medium", "msg": "pyyaml 6.0.1 -> 5.4.1 (downgraded)"}, {"kind": "license_changed", "key": "pkg:pypi/harbor-utils", "name": "harbor-utils", "old_version": "0.9.0", "new_version": "0.10.0", "old_license": "MIT", "new_license": "BUSL-1.1", "detail": "MIT -> BUSL-1.1", "transitive": false, "purl": "pkg:pypi/harbor-utils@0.10.0", "ecosystem": "pypi", "severity": "medium", "msg": "harbor-utils: license MIT -> BUSL-1.1"}, {"kind": "upgraded", "key": "pkg:pypi/flask", "name": "flask", "old_version": "2.3.3", "new_version": "3.0.3", "level": "major", "transitive": false, "purl": "pkg:pypi/flask@3.0.3", "ecosystem": "pypi", "severity": "medium", "msg": "flask 2.3.3 -> 3.0.3 (major)"}, {"kind": "upgraded", "key": "pkg:pypi/urllib3", "name": "urllib3", "old_version": "1.26.18", "new_version": "2.2.2", "level": "major", "transitive": false, "purl": "pkg:pypi/urllib3@2.2.2", "ecosystem": "pypi", "severity": "medium", "msg": "urllib3 1.26.18 -> 2.2.2 (major)"}, {"kind": "upgraded", "key": "pkg:pypi/werkzeug", "name": "werkzeug", "old_version": "2.3.8", "new_version": "3.0.3", "level": "major", "transitive": false, "purl": "pkg:pypi/werkzeug@3.0.3", "ecosystem": "pypi", "severity": "medium", "msg": "werkzeug 2.3.8 -> 3.0.3 (major)"}, {"kind": "upgraded", "key": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations", "name": "jackson-annotations", "old_version": "2.15.2", "new_version": "2.17.1", "level": "minor", "transitive": false, "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1", "ecosystem": "maven", "severity": "info", "msg": "jackson-annotations 2.15.2 -> 2.17.1 (minor)"}, {"kind": "upgraded", "key": "pkg:maven/com.fasterxml.jackson.core/jackson-core", "name": "jackson-core", "old_version": "2.15.2", "new_version": "2.17.1", "level": "minor", "transitive": false, "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1", "ecosystem": "maven", "severity": "info", "msg": "jackson-core 2.15.2 -> 2.17.1 (minor)"}, {"kind": "upgraded", "key": "pkg:maven/com.fasterxml.jackson.core/jackson-databind", "name": "jackson-databind", "old_version": "2.15.2", "new_version": "2.17.1", "level": "minor", "transitive": false, "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1", "ecosystem": "maven", "severity": "info", "msg": "jackson-databind 2.15.2 -> 2.17.1 (minor)"}, {"kind": "upgraded", "key": "pkg:maven/org.apache.logging.log4j/log4j-api", "name": "log4j-api", "old_version": "2.14.1", "new_version": "2.17.1", "level": "minor", "transitive": false, "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1", "ecosystem": "maven", "severity": "info", "msg": "log4j-api 2.14.1 -> 2.17.1 (minor)"}, {"kind": "upgraded", "key": "pkg:maven/org.apache.logging.log4j/log4j-core", "name": "log4j-core", "old_version": "2.14.1", "new_version": "2.17.1", "level": "minor", "transitive": false, "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1", "ecosystem": "maven", "severity": "info", "msg": "log4j-core 2.14.1 -> 2.17.1 (minor)"}, {"kind": "upgraded", "key": "pkg:npm/axios", "name": "axios", "old_version": "1.6.0", "new_version": "1.7.2", "level": "minor", "transitive": false, "purl": "pkg:npm/axios@1.7.2", "ecosystem": "npm", "severity": "info", "msg": "axios 1.6.0 -> 1.7.2 (minor)"}, {"kind": "upgraded", "key": "pkg:npm/follow-redirects", "name": "follow-redirects", "old_version": "1.15.3", "new_version": "1.15.6", "level": "patch", "transitive": false, "purl": "pkg:npm/follow-redirects@1.15.6", "ecosystem": "npm", "severity": "info", "msg": "follow-redirects 1.15.3 -> 1.15.6 (patch)"}, {"kind": "upgraded", "key": "pkg:npm/lodash", "name": "lodash", "old_version": "4.17.20", "new_version": "4.17.21", "level": "patch", "transitive": false, "purl": "pkg:npm/lodash@4.17.21", "ecosystem": "npm", "severity": "info", "msg": "lodash 4.17.20 -> 4.17.21 (patch)"}, {"kind": "upgraded", "key": "pkg:pypi/harbor-utils", "name": "harbor-utils", "old_version": "0.9.0", "new_version": "0.10.0", "level": "minor", "transitive": false, "purl": "pkg:pypi/harbor-utils@0.10.0", "ecosystem": "pypi", "severity": "info", "msg": "harbor-utils 0.9.0 -> 0.10.0 (minor)"}, {"kind": "upgraded", "key": "pkg:pypi/requests", "name": "requests", "old_version": "2.31.0", "new_version": "2.32.3", "level": "minor", "transitive": false, "purl": "pkg:pypi/requests@2.32.3", "ecosystem": "pypi", "severity": "info", "msg": "requests 2.31.0 -> 2.32.3 (minor)"}, {"kind": "added", "key": "pkg:npm/chart.js", "name": "chart.js", "new_version": "4.4.1", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > @harbor/report-widgets@0.2.0 > chart.js@4.4.1", "path": ["harbor-shop@1.5.0", "@harbor/report-widgets@0.2.0", "chart.js@4.4.1"], "transitive": true, "purl": "pkg:npm/chart.js@4.4.1", "ecosystem": "npm", "severity": "low", "msg": "chart.js 4.4.1 added (transitive) via @harbor/report-widgets@0.2.0"}, {"kind": "added", "key": "pkg:pypi/blinker", "name": "blinker", "new_version": "1.8.2", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > flask@3.0.3 > blinker@1.8.2", "path": ["harbor-shop@1.5.0", "flask@3.0.3", "blinker@1.8.2"], "transitive": true, "purl": "pkg:pypi/blinker@1.8.2", "ecosystem": "pypi", "severity": "low", "msg": "blinker 1.8.2 added (transitive) via flask@3.0.3"}, {"kind": "added", "key": "pkg:pypi/charset-normalizer", "name": "charset-normalizer", "new_version": "3.3.2", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > requests@2.32.3 > charset-normalizer@3.3.2", "path": ["harbor-shop@1.5.0", "requests@2.32.3", "charset-normalizer@3.3.2"], "transitive": true, "purl": "pkg:pypi/charset-normalizer@3.3.2", "ecosystem": "pypi", "severity": "low", "msg": "charset-normalizer 3.3.2 added (transitive) via requests@2.32.3"}, {"kind": "added", "key": "pkg:pypi/deprecated", "name": "deprecated", "new_version": "1.2.14", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > flask-limiter@3.7.0 > limits@3.13.0 > deprecated@1.2.14", "path": ["harbor-shop@1.5.0", "flask-limiter@3.7.0", "limits@3.13.0", "deprecated@1.2.14"], "transitive": true, "purl": "pkg:pypi/deprecated@1.2.14", "ecosystem": "pypi", "severity": "low", "msg": "deprecated 1.2.14 added (transitive) via flask-limiter@3.7.0 > limits@3.13.0"}, {"kind": "added", "key": "pkg:pypi/limits", "name": "limits", "new_version": "3.13.0", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > flask-limiter@3.7.0 > limits@3.13.0", "path": ["harbor-shop@1.5.0", "flask-limiter@3.7.0", "limits@3.13.0"], "transitive": true, "purl": "pkg:pypi/limits@3.13.0", "ecosystem": "pypi", "severity": "low", "msg": "limits 3.13.0 added (transitive) via flask-limiter@3.7.0"}, {"kind": "added", "key": "pkg:npm/%40harbor/report-widgets", "name": "@harbor/report-widgets", "new_version": "0.2.0", "new_license": "AGPL-3.0-only", "detail": "harbor-shop@1.5.0 > @harbor/report-widgets@0.2.0", "path": ["harbor-shop@1.5.0", "@harbor/report-widgets@0.2.0"], "transitive": false, "purl": "pkg:npm/%40harbor/report-widgets@0.2.0", "ecosystem": "npm", "severity": "info", "msg": "@harbor/report-widgets 0.2.0 added"}, {"kind": "added", "key": "pkg:pypi/flask-limiter", "name": "flask-limiter", "new_version": "3.7.0", "new_license": "MIT", "detail": "harbor-shop@1.5.0 > flask-limiter@3.7.0", "path": ["harbor-shop@1.5.0", "flask-limiter@3.7.0"], "transitive": false, "purl": "pkg:pypi/flask-limiter@3.7.0", "ecosystem": "pypi", "severity": "info", "msg": "flask-limiter 3.7.0 added"}, {"kind": "removed", "key": "pkg:pypi/chardet", "name": "chardet", "old_version": "5.2.0", "old_license": "LGPL-2.1-or-later", "transitive": false, "purl": "pkg:pypi/chardet@5.2.0", "ecosystem": "pypi", "severity": "info", "msg": "chardet 5.2.0 removed"}, {"kind": "depth_changed", "key": "pkg:pypi/markupsafe", "name": "markupsafe", "detail": "depth 3 -> 1", "transitive": false, "old_depth": 3, "new_depth": 1, "severity": "info", "msg": "markupsafe: depth 3 -> 1"}], "tree": {"roots": ["SPDXRef-pkg-generic-harbor-shop-1.5.0"], "edges": {"SPDXRef-pkg-generic-harbor-shop-1.5.0": ["SPDXRef-pkg-pypi-flask-3.0.3", "SPDXRef-pkg-pypi-flask-limiter-3.7.0", "SPDXRef-pkg-pypi-requests-2.32.3", "SPDXRef-pkg-pypi-pyyaml-5.4.1", "SPDXRef-pkg-pypi-psycopg2-2.9.9", "SPDXRef-pkg-pypi-harbor-utils-0.10.0", "SPDXRef-pkg-pypi-markupsafe-2.1.3", "SPDXRef-pkg-npm-react-18.2.0", "SPDXRef-pkg-npm-lodash-4.17.21", "SPDXRef-pkg-npm-jszip-3.10.1", "SPDXRef-pkg-npm-axios-1.7.2", "SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0", "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1", "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1"], "SPDXRef-pkg-pypi-flask-3.0.3": ["SPDXRef-pkg-pypi-werkzeug-3.0.3", "SPDXRef-pkg-pypi-jinja2-3.1.2", "SPDXRef-pkg-pypi-itsdangerous-2.1.2", "SPDXRef-pkg-pypi-click-8.1.7", "SPDXRef-pkg-pypi-blinker-1.8.2"], "SPDXRef-pkg-pypi-werkzeug-3.0.3": ["SPDXRef-pkg-pypi-markupsafe-2.1.3"], "SPDXRef-pkg-pypi-jinja2-3.1.2": ["SPDXRef-pkg-pypi-markupsafe-2.1.3"], "SPDXRef-pkg-pypi-requests-2.32.3": ["SPDXRef-pkg-pypi-urllib3-2.2.2", "SPDXRef-pkg-pypi-certifi-2024.7.4", "SPDXRef-pkg-pypi-idna-3.6", "SPDXRef-pkg-pypi-charset-normalizer-3.3.2"], "SPDXRef-pkg-pypi-harbor-utils-0.10.0": ["SPDXRef-pkg-pypi-requests-2.32.3", "SPDXRef-pkg-pypi-pyyaml-5.4.1"], "SPDXRef-pkg-npm-react-18.2.0": ["SPDXRef-pkg-npm-loose-envify-1.4.0"], "SPDXRef-pkg-npm-loose-envify-1.4.0": ["SPDXRef-pkg-npm-js-tokens-4.0.0"], "SPDXRef-pkg-npm-jszip-3.10.1": ["SPDXRef-pkg-npm-pako-1.0.11"], "SPDXRef-pkg-npm-axios-1.7.2": ["SPDXRef-pkg-npm-follow-redirects-1.15.6"], "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1": ["SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.17.1"], "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1": ["SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.17.1", "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.17.1"], "SPDXRef-pkg-pypi-flask-limiter-3.7.0": ["SPDXRef-pkg-pypi-flask-3.0.3", "SPDXRef-pkg-pypi-limits-3.13.0"], "SPDXRef-pkg-pypi-limits-3.13.0": ["SPDXRef-pkg-pypi-deprecated-1.2.14"], "SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0": ["SPDXRef-pkg-npm-chart.js-4.4.1", "SPDXRef-pkg-npm-pako-1.0.11"]}, "nodes": {"SPDXRef-pkg-pypi-itsdangerous-2.1.2": {"l": "itsdangerous@2.1.2", "s": "", "p": false}, "SPDXRef-pkg-pypi-pyyaml-5.4.1": {"l": "pyyaml@5.4.1", "s": "downgraded", "p": false}, "SPDXRef-pkg-npm-loose-envify-1.4.0": {"l": "loose-envify@1.4.0", "s": "", "p": false}, "SPDXRef-pkg-pypi-flask-limiter-3.7.0": {"l": "flask-limiter@3.7.0", "s": "added", "p": true}, "SPDXRef-pkg-npm-pako-1.0.11": {"l": "pako@1.0.11", "s": "", "p": false}, "SPDXRef-pkg-pypi-requests-2.32.3": {"l": "requests@2.32.3", "s": "upgraded", "p": true}, "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1": {"l": "log4j-core@2.17.1", "s": "upgraded", "p": false}, "SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0": {"l": "@harbor/report-widgets@0.2.0", "s": "added", "p": true}, "SPDXRef-pkg-pypi-psycopg2-2.9.9": {"l": "psycopg2@2.9.9", "s": "", "p": false}, "SPDXRef-pkg-npm-axios-1.7.2": {"l": "axios@1.7.2", "s": "upgraded", "p": false}, "SPDXRef-pkg-npm-chart.js-4.4.1": {"l": "chart.js@4.4.1", "s": "added", "p": false}, "SPDXRef-pkg-npm-jszip-3.10.1": {"l": "jszip@3.10.1", "s": "", "p": false}, "SPDXRef-pkg-pypi-limits-3.13.0": {"l": "limits@3.13.0", "s": "added", "p": true}, "SPDXRef-pkg-npm-js-tokens-4.0.0": {"l": "js-tokens@4.0.0", "s": "", "p": false}, "SPDXRef-pkg-npm-follow-redirects-1.15.6": {"l": "follow-redirects@1.15.6", "s": "upgraded", "p": false}, "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.17.1": {"l": "log4j-api@2.17.1", "s": "upgraded", "p": false}, "SPDXRef-pkg-npm-react-18.2.0": {"l": "react@18.2.0", "s": "", "p": false}, "SPDXRef-pkg-npm-lodash-4.17.21": {"l": "lodash@4.17.21", "s": "upgraded", "p": false}, "SPDXRef-pkg-pypi-charset-normalizer-3.3.2": {"l": "charset-normalizer@3.3.2", "s": "added", "p": false}, "SPDXRef-pkg-pypi-click-8.1.7": {"l": "click@8.1.7", "s": "", "p": false}, "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.17.1": {"l": "jackson-core@2.17.1", "s": "upgraded", "p": false}, "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.17.1": {"l": "jackson-annotations@2.17.1", "s": "upgraded", "p": false}, "SPDXRef-pkg-pypi-certifi-2024.7.4": {"l": "certifi@2024.7.4", "s": "hash_changed", "p": false}, "SPDXRef-pkg-pypi-deprecated-1.2.14": {"l": "deprecated@1.2.14", "s": "added", "p": false}, "SPDXRef-pkg-pypi-jinja2-3.1.2": {"l": "jinja2@3.1.2", "s": "", "p": false}, "SPDXRef-pkg-pypi-blinker-1.8.2": {"l": "blinker@1.8.2", "s": "added", "p": false}, "SPDXRef-pkg-pypi-werkzeug-3.0.3": {"l": "werkzeug@3.0.3", "s": "upgraded", "p": false}, "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1": {"l": "jackson-databind@2.17.1", "s": "upgraded", "p": false}, "SPDXRef-pkg-pypi-urllib3-2.2.2": {"l": "urllib3@2.2.2", "s": "upgraded", "p": false}, "SPDXRef-pkg-pypi-markupsafe-2.1.3": {"l": "markupsafe@2.1.3", "s": "depth_changed", "p": false}, "SPDXRef-pkg-pypi-harbor-utils-0.10.0": {"l": "harbor-utils@0.10.0", "s": "license_changed", "p": false}, "SPDXRef-pkg-pypi-flask-3.0.3": {"l": "flask@3.0.3", "s": "upgraded", "p": true}, "SPDXRef-pkg-generic-harbor-shop-1.5.0": {"l": "harbor-shop@1.5.0", "s": "", "p": true}, "SPDXRef-pkg-pypi-idna-3.6": {"l": "idna@3.6", "s": "", "p": false}}}, "licenses": {"categories": {"permissive": 29, "weak-copyleft": 2, "source-available": 1, "network-copyleft": 1}, "ids": [{"id": "MIT", "n": 16, "cat": "permissive", "osi": true, "name": "MIT License"}, {"id": "BSD-3-Clause", "n": 7, "cat": "permissive", "osi": true, "name": "BSD 3-Clause \"New\" or \"Revised\" License"}, {"id": "Apache-2.0", "n": 6, "cat": "permissive", "osi": true, "name": "Apache License 2.0"}, {"id": "MPL-2.0", "n": 1, "cat": "weak-copyleft", "osi": true, "name": "Mozilla Public License 2.0"}, {"id": "LGPL-3.0-or-later", "n": 1, "cat": "weak-copyleft", "osi": true, "name": "GNU Lesser General Public License v3.0 or later"}, {"id": "BUSL-1.1", "n": 1, "cat": "source-available", "osi": false, "name": "Business Source License 1.1"}, {"id": "GPL-3.0-or-later", "n": 1, "cat": "strong-copyleft", "osi": true, "name": "GNU General Public License v3.0 or later"}, {"id": "Zlib", "n": 1, "cat": "permissive", "osi": true, "name": "zlib License"}, {"id": "AGPL-3.0-only", "n": 1, "cat": "network-copyleft", "osi": true, "name": "GNU Affero General Public License v3.0 only"}], "expressions": [{"expr": "MIT", "n": 14}, {"expr": "BSD-3-Clause", "n": 7}, {"expr": "Apache-2.0", "n": 6}, {"expr": "MPL-2.0", "n": 1}, {"expr": "LGPL-3.0-or-later", "n": 1}, {"expr": "BUSL-1.1", "n": 1}, {"expr": "MIT OR GPL-3.0-or-later", "n": 1}, {"expr": "MIT AND Zlib", "n": 1}, {"expr": "AGPL-3.0-only", "n": 1}], "listVersion": "3.25", "catHelp": {"permissive": "Use, change and ship with attribution; no duty to share source.", "public-domain": "Dedication to the public domain or equivalent waiver.", "weak-copyleft": "Changes to the licensed files must be shared; larger works may use other licenses.", "strong-copyleft": "Distributed derivative works must be released under the same license.", "network-copyleft": "Strong copyleft that also triggers when users interact over a network.", "source-available": "Source is readable but use is restricted (not open source)."}}, "policy": {"passed": false, "counts": {"pass": 32, "warn": 0, "fail": 1}, "verdicts": [{"ref": "SPDXRef-pkg-npm-40harbor-report-widgets-0.2.0", "name": "@harbor/report-widgets", "version": "0.2.0", "purl": "pkg:npm/%40harbor/report-widgets@0.2.0", "license": "AGPL-3.0-only", "status": "fail", "reason": "denied: AGPL-3.0-only"}, {"ref": "SPDXRef-pkg-npm-axios-1.7.2", "name": "axios", "version": "1.7.2", "purl": "pkg:npm/axios@1.7.2", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-blinker-1.8.2", "name": "blinker", "version": "1.8.2", "purl": "pkg:pypi/blinker@1.8.2", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-certifi-2024.7.4", "name": "certifi", "version": "2024.7.4", "purl": "pkg:pypi/certifi@2024.7.4", "license": "MPL-2.0", "status": "pass", "reason": "allowed", "choice": "MPL-2.0"}, {"ref": "SPDXRef-pkg-pypi-charset-normalizer-3.3.2", "name": "charset-normalizer", "version": "3.3.2", "purl": "pkg:pypi/charset-normalizer@3.3.2", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-npm-chart.js-4.4.1", "name": "chart.js", "version": "4.4.1", "purl": "pkg:npm/chart.js@4.4.1", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-click-8.1.7", "name": "click", "version": "8.1.7", "purl": "pkg:pypi/click@8.1.7", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-pypi-deprecated-1.2.14", "name": "deprecated", "version": "1.2.14", "purl": "pkg:pypi/deprecated@1.2.14", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-flask-3.0.3", "name": "flask", "version": "3.0.3", "purl": "pkg:pypi/flask@3.0.3", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-pypi-flask-limiter-3.7.0", "name": "flask-limiter", "version": "3.7.0", "purl": "pkg:pypi/flask-limiter@3.7.0", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-npm-follow-redirects-1.15.6", "name": "follow-redirects", "version": "1.15.6", "purl": "pkg:npm/follow-redirects@1.15.6", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-harbor-utils-0.10.0", "name": "harbor-utils", "version": "0.10.0", "purl": "pkg:pypi/harbor-utils@0.10.0", "license": "BUSL-1.1", "status": "pass", "reason": "allowed", "choice": "BUSL-1.1", "waiver": "Internal library, BUSL use grant covers us (ticket LEGAL-42)"}, {"ref": "SPDXRef-pkg-pypi-idna-3.6", "name": "idna", "version": "3.6", "purl": "pkg:pypi/idna@3.6", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-pypi-itsdangerous-2.1.2", "name": "itsdangerous", "version": "2.1.2", "purl": "pkg:pypi/itsdangerous@2.1.2", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-annotations-2.17.1", "name": "jackson-annotations", "version": "2.17.1", "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-annotations@2.17.1", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-core-2.17.1", "name": "jackson-core", "version": "2.17.1", "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-core@2.17.1", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-maven-com.fasterxml.jackson.core-jackson-databind-2.17.1", "name": "jackson-databind", "version": "2.17.1", "purl": "pkg:maven/com.fasterxml.jackson.core/jackson-databind@2.17.1", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-pypi-jinja2-3.1.2", "name": "jinja2", "version": "3.1.2", "purl": "pkg:pypi/jinja2@3.1.2", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-npm-js-tokens-4.0.0", "name": "js-tokens", "version": "4.0.0", "purl": "pkg:npm/js-tokens@4.0.0", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-npm-jszip-3.10.1", "name": "jszip", "version": "3.10.1", "purl": "pkg:npm/jszip@3.10.1", "license": "MIT OR GPL-3.0-or-later", "status": "pass", "reason": "allowed via MIT", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-limits-3.13.0", "name": "limits", "version": "3.13.0", "purl": "pkg:pypi/limits@3.13.0", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-npm-lodash-4.17.21", "name": "lodash", "version": "4.17.21", "purl": "pkg:npm/lodash@4.17.21", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-api-2.17.1", "name": "log4j-api", "version": "2.17.1", "purl": "pkg:maven/org.apache.logging.log4j/log4j-api@2.17.1", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-maven-org.apache.logging.log4j-log4j-core-2.17.1", "name": "log4j-core", "version": "2.17.1", "purl": "pkg:maven/org.apache.logging.log4j/log4j-core@2.17.1", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-npm-loose-envify-1.4.0", "name": "loose-envify", "version": "1.4.0", "purl": "pkg:npm/loose-envify@1.4.0", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-markupsafe-2.1.3", "name": "markupsafe", "version": "2.1.3", "purl": "pkg:pypi/markupsafe@2.1.3", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}, {"ref": "SPDXRef-pkg-npm-pako-1.0.11", "name": "pako", "version": "1.0.11", "purl": "pkg:npm/pako@1.0.11", "license": "MIT AND Zlib", "status": "pass", "reason": "allowed", "choice": "MIT AND Zlib"}, {"ref": "SPDXRef-pkg-pypi-psycopg2-2.9.9", "name": "psycopg2", "version": "2.9.9", "purl": "pkg:pypi/psycopg2@2.9.9", "license": "LGPL-3.0-or-later", "status": "pass", "reason": "allowed", "choice": "LGPL-3.0-or-later"}, {"ref": "SPDXRef-pkg-pypi-pyyaml-5.4.1", "name": "pyyaml", "version": "5.4.1", "purl": "pkg:pypi/pyyaml@5.4.1", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-npm-react-18.2.0", "name": "react", "version": "18.2.0", "purl": "pkg:npm/react@18.2.0", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-requests-2.32.3", "name": "requests", "version": "2.32.3", "purl": "pkg:pypi/requests@2.32.3", "license": "Apache-2.0", "status": "pass", "reason": "allowed", "choice": "Apache-2.0"}, {"ref": "SPDXRef-pkg-pypi-urllib3-2.2.2", "name": "urllib3", "version": "2.2.2", "purl": "pkg:pypi/urllib3@2.2.2", "license": "MIT", "status": "pass", "reason": "allowed", "choice": "MIT"}, {"ref": "SPDXRef-pkg-pypi-werkzeug-3.0.3", "name": "werkzeug", "version": "3.0.3", "purl": "pkg:pypi/werkzeug@3.0.3", "license": "BSD-3-Clause", "status": "pass", "reason": "allowed", "choice": "BSD-3-Clause"}]}, "qOld": {"score": 76.0, "complete": false, "components": 28, "elements": [{"id": "supplier", "label": "Supplier name", "have": 9, "total": 28, "ratio": 0.3214, "missing": ["flask@2.3.3", "werkzeug@2.3.8", "jinja2@3.1.2", "markupsafe@2.1.3", "itsdangerous@2.1.2", "click@8.1.7", "requests@2.31.0", "urllib3@1.26.18", "certifi@2024.7.4", "idna@3.6", "chardet@5.2.0", "pyyaml@6.0.1", "psycopg2@2.9.9", "loose-envify@1.4.0", "js-tokens@4.0.0", "jszip@3.10.1", "pako@1.0.11", "axios@1.6.0", "follow-redirects@1.15.3"]}, {"id": "name", "label": "Component name", "have": 28, "total": 28, "ratio": 1.0, "missing": []}, {"id": "version", "label": "Version", "have": 28, "total": 28, "ratio": 1.0, "missing": []}, {"id": "unique_id", "label": "Unique identifier", "have": 28, "total": 28, "ratio": 1.0, "missing": []}, {"id": "dependency", "label": "Dependency relationship", "have": 28, "total": 28, "ratio": 1.0, "missing": []}, {"id": "author", "label": "Author of SBOM data", "have": 0, "total": 1, "ratio": 0.0, "missing": ["document"]}, {"id": "timestamp", "label": "Timestamp", "have": 1, "total": 1, "ratio": 1.0, "missing": []}], "notes": ["Only a tool is named as creator; NTIA asks for the author of the SBOM data."]}, "qNew": {"score": 98.3, "complete": false, "components": 34, "elements": [{"id": "supplier", "label": "Supplier name", "have": 30, "total": 34, "ratio": 0.8824, "missing": ["loose-envify@1.4.0", "js-tokens@4.0.0", "follow-redirects@1.15.6", "deprecated@1.2.14"]}, {"id": "name", "label": "Component name", "have": 34, "total": 34, "ratio": 1.0, "missing": []}, {"id": "version", "label": "Version", "have": 34, "total": 34, "ratio": 1.0, "missing": []}, {"id": "unique_id", "label": "Unique identifier", "have": 34, "total": 34, "ratio": 1.0, "missing": []}, {"id": "dependency", "label": "Dependency relationship", "have": 34, "total": 34, "ratio": 1.0, "missing": []}, {"id": "author", "label": "Author of SBOM data", "have": 1, "total": 1, "ratio": 1.0, "missing": []}, {"id": "timestamp", "label": "Timestamp", "have": 1, "total": 1, "ratio": 1.0, "missing": []}], "notes": []}}</script>
+<script>
+"use strict";
+const D = JSON.parse(document.getElementById("data").textContent);
+const stage = document.getElementById("stage"), tip = document.getElementById("tip");
+const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
+const info = key => `<span class="i" data-tip="${key}" tabindex="0" aria-label="What does this mean?">?</span>`;
+const C = D.counts || {};
+const label = s => s.root || s.name || s.source || "sbom";
+
+const KINDS = {
+  hash_changed: ["Hash changed", "bad", "Same version, different hash. The bytes behind this version are not the ones shipped before."],
+  downgraded: ["Downgraded", "bad", "Moved to a lower version."],
+  license_changed: ["License changed", "warn", "The license expression is different from the old release."],
+  upgraded: ["Upgraded", "good", "Moved to a higher version. The level says which part of the version changed."],
+  version_changed: ["Version changed", "warn", "The version changed but the two strings could not be ordered."],
+  added: ["Added", "info", "New in this release. Transitive means something else pulled it in."],
+  removed: ["Removed", "flat", "Gone from this release."],
+  depth_changed: ["Depth changed", "flat", "Distance from the app in the dependency graph changed."]
+};
+const TIPS = {
+  who: `<span class="t">sbom-diff ${esc(D.version)}</span>Compares two SBOMs of the same product and flags what changed between releases.`,
+  data: `<span class="t">Inputs</span>Old: ${esc(D.old.source || label(D.old))} (${esc(D.old.format)} ${esc(D.old.spec_version)})<br>New: ${esc(D.new.source || label(D.new))} (${esc(D.new.format)} ${esc(D.new.spec_version)})`,
+  red: `<span class="t">Red flags</span>Same-version hash changes and downgrades. Both are worth a human look before release.`,
+  trans: `<span class="t">New transitive</span>Added packages that your direct dependencies pulled in. The tree view shows the path.`,
+  lvl: `<span class="t">Upgrade level</span>Which part of the version moved. SemVer for npm and friends, PEP 440 for PyPI, a generic tokenizer for Maven and others.`,
+  tree: `<span class="t">Tree</span>The new release's dependency graph. Coral = added, outlined = on the path to something added, green = upgraded. A node seen earlier is shown once and dimmed after.`,
+  cat: `<span class="t">Categories</span>This project's own grouping of the bundled SPDX subset. Each component counts once: OR takes the least restrictive branch (you may choose it), AND the most restrictive part.`,
+  policy: `<span class="t">Policy</span>OR passes if any branch is allowed; AND needs every part allowed. Deny beats allow.`,
+  ntia: `<span class="t">NTIA minimum elements</span>Seven fields from the 2021 NTIA report. Per-component fields score the share of components that have them; author and timestamp are yes or no.`,
+  base: `<span class="t">Tick = old release</span>The bar is the new SBOM, the dark tick is the old one.`
+};
+for (const [k, v] of Object.entries(KINDS)) TIPS["k_" + k] = `<span class="t">${v[0]}</span>${v[2]}`;
+
+document.getElementById("midtext").textContent = `${label(D.old)}  ->  ${label(D.new)}`;
+document.getElementById("chip").textContent = `${D.old.components} -> ${D.new.components} components`;
+
+const kindPill = k => { const v = KINDS[k] || [k, "flat"]; return `<span class="pill ${v[1]}">${esc(v[0])}</span>` };
+const sevPill = s => `<span class="pill ${s === "high" ? "bad" : s === "medium" ? "warn" : s === "low" ? "info" : "flat"}">${esc(s)}</span>`;
+
+function bars(rows, key, max) {
+  return `<div class="fc">${rows.map((f, i) => `<div class="row" data-f="${key}:${i}" tabindex="0" aria-label="${esc(f.n)}: ${f.v}">
+      <div class="name">${esc(f.n)}${f.s ? `<small>${esc(f.s)}</small>` : ""}</div>
+      <div class="ftrack"><i class="fill" style="width:${max ? Math.max(1.5, 100 * f.v / max) : 0}%;--c:${f.c}"></i>${f.b == null ? "" : `<i class="base" style="left:${max ? 100 * f.b / max : 0}%"></i>`}</div>
+      <div class="val num">${f.label != null ? esc(f.label) : f.v}</div></div>`).join("")}</div>`;
+}
+const BARSETS = {};
+
+function overview() {
+  const red = (C.hash_changed || 0) + (C.downgraded || 0);
+  const up = C.upgraded || 0;
+  const pol = D.policy;
+  const rows = Object.keys(KINDS).filter(k => C[k]).map(k => ({n: KINDS[k][0], v: C[k], c: `var(--${KINDS[k][1] === "flat" ? "ink-3" : KINDS[k][1] === "info" ? "info" : KINDS[k][1] === "bad" ? "me" : KINDS[k][1]})`, tip: KINDS[k][2], kind: k}));
+  BARSETS.k = rows;
+  const max = Math.max(1, ...rows.map(r => r.v));
+  const qn = D.qNew, qo = D.qOld;
+  return `<div class="head"><div><h1>${esc(label(D.old))} to ${esc(label(D.new))}</h1>
+    <p class="sub">${D.changes.length} changes between the two SBOMs. ${red ? `<b>${red} red flag${red > 1 ? "s" : ""}</b> need a look.` : "No red flags."} ${pol ? (pol.passed ? "License policy passes." : `License policy fails for ${pol.counts.fail} component${pol.counts.fail > 1 ? "s" : ""}.`) : ""}</p></div>
+    <span class="tag">${esc((D.new.timestamp || "").slice(0, 10) || "no timestamp")}</span></div>
+  <div class="tiles">
+    <div class="card lift tile ${red ? "solid" : ""}"><span class="lbl">Red flags ${info("red")}</span><span class="big num">${red}</span><span class="note">${C.hash_changed || 0} hash, ${C.downgraded || 0} downgrade</span></div>
+    <div class="card lift tile"><span class="lbl">Upgrades ${info("lvl")}</span><span class="big num">${up}</span><span class="pill ${C["upgraded:major"] ? "warn" : "good"}">${C["upgraded:major"] || 0} major / ${C["upgraded:minor"] || 0} minor / ${C["upgraded:patch"] || 0} patch</span></div>
+    <div class="card lift tile"><span class="lbl">Added ${info("trans")}</span><span class="big num">${C.added || 0}<small> +</small></span><span class="pill info">${C["added:transitive"] || 0} transitive</span></div>
+    <div class="card lift tile"><span class="lbl">NTIA score ${info("ntia")}</span><span class="big num">${qn ? Math.round(qn.score) : "-"}<small>/100</small></span>${qo && qn ? `<span class="pill ${qn.score >= qo.score ? "good" : "bad"}">was ${Math.round(qo.score)}</span>` : ""}</div>
+  </div>
+  <div class="grid2">
+    <section class="card panel-card"><div class="row-head"><h2>Changes by kind</h2></div>
+      ${rows.length ? bars(rows, "k", max) : `<p class="empty">No component changes.</p>`}<p class="hint">Hover or tap a row for what it means. The Changes view has filters.</p></section>
+    <section class="card panel-card solid-read"><h2>Look at these first</h2>${firstLook()}</section>
+  </div>`;
+}
+function firstLook() {
+  const top = D.changes.filter(c => c.severity === "high" || c.severity === "medium").slice(0, 8);
+  if (!top.length) return `<p class="empty">Nothing above low severity.</p>`;
+  return `<div class="scroll"><table><thead><tr><th>Severity</th><th>Change</th></tr></thead><tbody>${top.map(c => `<tr><td>${sevPill(c.severity)}</td><td>${esc(c.msg)}</td></tr>`).join("")}</tbody></table></div>`;
+}
+
+let filterKind = "all", filterText = "";
+function changes() {
+  const kinds = ["all", ...Object.keys(KINDS).filter(k => C[k])];
+  return `<div class="head"><div><h1>Changes</h1><p class="sub">Every difference between the two releases, worst first. Filter by kind or search by name or purl.</p></div><span class="tag">${D.changes.length} rows</span></div>
+  <section class="card panel-card solid-read">
+    <div class="filters" role="group" aria-label="Filter by kind">${kinds.map(k => `<button type="button" class="fbtn" data-kind="${k}" aria-pressed="${k === filterKind}">${k === "all" ? "All" : esc(KINDS[k][0])}<span class="num">${k === "all" ? D.changes.length : C[k]}</span></button>`).join("")}
+      <input class="search" id="q" type="search" placeholder="Search name or purl" aria-label="Search changes" value="${esc(filterText)}"></div>
+    <div class="scroll"><table><thead><tr><th>Severity</th><th>Kind</th><th>Component</th><th>Old</th><th>New</th><th>Detail</th></tr></thead><tbody id="rows"></tbody></table></div>
+  </section>`;
+}
+function fillRows() {
+  const body = document.getElementById("rows");
+  if (!body) return;
+  const q = filterText.trim().toLowerCase();
+  const rows = D.changes.filter(c => (filterKind === "all" || c.kind === filterKind) && (!q || (c.name + " " + (c.purl || c.key)).toLowerCase().includes(q)));
+  body.innerHTML = rows.length ? rows.map(c => {
+    const oldv = c.kind === "license_changed" ? c.old_license : c.kind === "depth_changed" ? c.old_depth : c.old_version;
+    const newv = c.kind === "license_changed" ? c.new_license : c.kind === "depth_changed" ? c.new_depth : c.new_version;
+    const detail = c.kind === "upgraded" ? `<span class="pill ${c.level === "major" ? "warn" : "flat"}">${esc(c.level)}</span>` : c.kind === "added" ? (c.transitive ? `transitive<span class="path">${esc((c.path || []).join(" > "))}</span>` : "direct") : esc(c.detail || "");
+    return `<tr><td>${sevPill(c.severity)}</td><td>${kindPill(c.kind)}</td><td><b>${esc(c.name)}</b><span class="path">${esc(c.purl || c.key)}</span></td><td class="num">${esc(oldv)}</td><td class="num">${esc(newv)}</td><td>${detail}</td></tr>`;
+  }).join("") : `<tr><td colspan="6" class="empty">No changes match.</td></tr>`;
+}
+
+let onlyChanged = true;
+function tree() {
+  return `<div class="head"><div><h1>Dependency tree ${info("tree")}</h1><p class="sub">The new release's graph. New paths are outlined so you can see which direct dependency pulled each new package in.</p></div>
+    <span class="tag">${Object.keys(D.tree.nodes).length} nodes</span></div>
+  <section class="card panel-card solid-read">
+    <div class="filters"><button type="button" class="fbtn" id="onlyChanged" aria-pressed="${onlyChanged}">Only branches with changes</button>
+      <span class="legend"><span><span class="node st-added">added</span></span><span><span class="node onpath">on a new path</span></span><span><span class="node st-upgraded">upgraded</span></span><span><span class="node st-hash_changed">red flag</span></span><span><span class="node st-license_changed">license</span></span></span></div>
+    <div id="treebox">${renderTree()}</div>
+  </section>`;
+}
+function renderTree() {
+  const T = D.tree, seen = new Set(), interesting = new Map();
+  const isInt = (ref, stack = new Set()) => {
+    if (interesting.has(ref)) return interesting.get(ref);
+    if (stack.has(ref)) return false;
+    stack.add(ref);
+    const n = T.nodes[ref] || {};
+    let v = !!n.s || !!n.p;
+    for (const c of T.edges[ref] || []) if (isInt(c, stack)) v = true;
+    stack.delete(ref);
+    interesting.set(ref, v);
+    return v;
+  };
+  let budget = 4000;
+  const node = (ref, depth) => {
+    const n = T.nodes[ref] || {l: ref, s: ""};
+    const kids = (T.edges[ref] || []).filter(c => !onlyChanged || isInt(c));
+    const dup = seen.has(ref);
+    seen.add(ref);
+    const tipKey = n.s ? `data-tip="k_${esc(n.s)}" tabindex="0"` : "";
+    const chip = `<span class="node ${n.s ? "st-" + esc(n.s) : ""} ${n.p ? "onpath" : ""} ${dup ? "dup" : ""}" ${tipKey}>${esc(n.l)}</span>`;
+    if (--budget < 0) return "";
+    if (!kids.length || dup || depth > 14) return `<li><span class="leaf">${chip}${dup && kids.length ? ` <span class="note">(shown above)</span>` : ""}</span></li>`;
+    return `<li><details ${depth < 4 || onlyChanged ? "open" : ""}><summary>${chip}<span class="note num">${kids.length}</span></summary><ul>${kids.map(c => node(c, depth + 1)).join("")}</ul></details></li>`;
+  };
+  const roots = T.roots.filter(r => !onlyChanged || isInt(r));
+  if (!roots.length) return `<p class="empty">${onlyChanged ? "No changed branches. Turn the filter off to see the whole tree." : "No dependency graph in this SBOM."}</p>`;
+  return `<ul class="tree">${roots.map(r => node(r, 0)).join("")}</ul>`;
+}
+
+const CAT_COLOR = {"permissive": "var(--good)", "public-domain": "var(--good)", "weak-copyleft": "var(--info)", "strong-copyleft": "var(--warn)", "network-copyleft": "var(--me)", "source-available": "var(--me)", "unknown": "var(--ink-3)", "none": "var(--ink-3)", "unparseable": "var(--ink-3)"};
+function licenses() {
+  const L = D.licenses, cats = Object.entries(L.categories);
+  const rows = cats.map(([k, v]) => ({n: k, v, c: CAT_COLOR[k] || "var(--ink-3)", tip: (L.catHelp || {})[k] || (k === "none" ? "No license information in the SBOM." : k === "unknown" ? "Mentions an id that is not in the bundled list." : "")}));
+  BARSETS.c = rows;
+  const max = Math.max(1, ...rows.map(r => r.v));
+  const pol = D.policy;
+  return `<div class="head"><div><h1>Licenses</h1><p class="sub">What the new release ships under. Categories come from a bundled subset of SPDX License List ${esc(L.listVersion)}. This is not legal advice.</p></div>${pol ? `<span class="tag">policy ${pol.passed ? "pass" : "fail"}</span>` : ""}</div>
+  <div class="grid2">
+    <section class="card panel-card"><div class="row-head"><h2>By category ${info("cat")}</h2></div>${rows.length ? bars(rows, "c", max) : `<p class="empty">No components.</p>`}</section>
+    <section class="card panel-card solid-read"><h2>By license id</h2><div class="scroll"><table class="narrow"><thead><tr><th>Id</th><th>Category</th><th>OSI</th><th class="n">Components</th></tr></thead>
+      <tbody>${L.ids.map(r => `<tr><td><code>${esc(r.id)}</code><span class="path">${esc(r.name)}</span></td><td>${esc(r.cat)}</td><td>${r.osi ? "yes" : "no"}</td><td class="n num">${r.n}</td></tr>`).join("") || `<tr><td colspan="4" class="empty">None</td></tr>`}</tbody></table></div></section>
+  </div>
+  ${pol ? `<section class="card panel-card solid-read"><div class="row-head"><h2>Policy verdicts ${info("policy")}</h2><span class="legend"><span class="pill good">${pol.counts.pass} pass</span><span class="pill warn">${pol.counts.warn} warn</span><span class="pill bad">${pol.counts.fail} fail</span></span></div>
+    <div class="scroll"><table><thead><tr><th>Status</th><th>Component</th><th>Expression</th><th>Why</th></tr></thead><tbody>${pol.verdicts.filter(v => v.status !== "pass" || v.waiver || (v.choice && v.choice !== v.license)).map(v => `<tr><td><span class="pill ${v.status === "fail" ? "bad" : v.status === "warn" ? "warn" : "good"}">${esc(v.status)}</span></td><td>${esc(v.name)} <span class="num">${esc(v.version || "")}</span></td><td><code>${esc(v.license || "none")}</code></td><td>${esc(v.reason)}${v.waiver ? `<span class="path">waiver: ${esc(v.waiver)}</span>` : ""}</td></tr>`).join("") || `<tr><td colspan="4" class="empty">Every component passes with a single allowed license.</td></tr>`}</tbody></table></div></section>` : `<section class="card panel-card"><p>No policy given. Run with <code>--policy policy.toml</code> to see verdicts here.</p></section>`}`;
+}
+
+function quality() {
+  const qn = D.qNew, qo = D.qOld;
+  if (!qn) return `<p class="empty">No quality data.</p>`;
+  const rows = qn.elements.map((e, i) => {
+    const o = qo ? qo.elements[i] : null;
+    return {n: e.label, s: `${e.have} of ${e.total}`, v: Math.round(100 * e.ratio), b: o ? Math.round(100 * o.ratio) : null, label: `${Math.round(100 * e.ratio)}%`, c: e.ratio === 1 ? "var(--good)" : e.ratio >= .5 ? "var(--warn)" : "var(--me)", e, o};
+  });
+  BARSETS.q = rows;
+  const ring = (q, name) => `<div class="scorecard"><div class="ring" style="--p:${q.score};--c:${q.score >= 90 ? "var(--good)" : q.score >= 60 ? "var(--warn)" : "var(--me)"}"><span class="num">${Math.round(q.score)}</span></div>
+    <div><b>${esc(name)}</b><div class="note">${q.components} components. ${q.complete ? "All seven elements present." : "Some elements missing."}</div>${(q.notes || []).map(n => `<div class="note">${esc(n)}</div>`).join("")}</div></div>`;
+  const missing = qn.elements.filter(e => e.missing.length && e.total > 1);
+  return `<div class="head"><div><h1>NTIA minimum elements ${info("ntia")}</h1><p class="sub">How complete each SBOM is against the NTIA baseline. A higher score means fewer blind spots when you match components to advisories.</p></div></div>
+  <div class="grid2">
+    <section class="card panel-card">${ring(qn, "New: " + label(D.new))}</section>
+    ${qo ? `<section class="card panel-card">${ring(qo, "Old: " + label(D.old))}</section>` : ""}
+  </div>
+  <section class="card panel-card"><div class="row-head"><h2>Element coverage ${info("base")}</h2><div class="legend"><span><i class="sw" style="--c:var(--good)"></i>Complete</span><span><i class="sw" style="--c:var(--warn)"></i>Partial</span><span><i class="sw" style="--c:var(--me)"></i>Mostly missing</span>${qo ? `<span><i class="tk"></i>Old release</span>` : ""}</div></div>
+    ${bars(rows, "q", 100)}</section>
+  ${missing.length ? `<section class="card panel-card solid-read"><h2>Components missing an element</h2><div class="scroll"><table><thead><tr><th>Element</th><th>Missing for</th></tr></thead><tbody>${missing.map(e => `<tr><td>${esc(e.label)}</td><td>${esc(e.missing.slice(0, 12).join(", "))}${e.missing.length > 12 ? ` and ${e.total - e.have - 12} more` : ""}</td></tr>`).join("")}</tbody></table></div></section>` : ""}`;
+}
+
+/* Tooltip: hover with a mouse, focus with a keyboard, tap on a phone */
+const SEL = "[data-tip],[data-f]";
+let tipFor = null;
+function tipHTML(el) {
+  if (el.dataset.tip) return TIPS[el.dataset.tip] || "";
+  if (el.dataset.f) {
+    const [k, i] = el.dataset.f.split(":"), r = (BARSETS[k] || [])[+i];
+    if (!r) return "";
+    if (k === "q") return `<span class="t">${esc(r.n)}</span>${esc(r.e.description || "")}<hr><div class="r"><span>New</span><span class="v">${r.e.have}/${r.e.total}</span></div>${r.o ? `<div class="r"><span>Old</span><span class="v">${r.o.have}/${r.o.total}</span></div>` : ""}`;
+    return `<span class="t">${esc(r.n)}</span>${esc(r.tip || "")}<hr><div class="r"><span>Count</span><span class="v">${r.v}</span></div>`;
+  }
+  return "";
+}
+function showTip(el) {
+  const h = tipHTML(el);
+  if (!h) return hideTip();
+  tipFor = el; tip.innerHTML = h; tip.classList.add("on");
+  const r = (el.classList.contains("row") ? el.querySelector(".ftrack") : el).getBoundingClientRect();
+  const t = tip.getBoundingClientRect(), pad = 12, vw = innerWidth, vh = innerHeight;
+  const left = Math.max(pad, Math.min(r.left + r.width / 2 - t.width / 2, vw - t.width - pad));
+  let top = r.top - t.height - 10;
+  if (top < pad) top = Math.min(r.bottom + 10, vh - t.height - pad);
+  tip.style.left = left + "px"; tip.style.top = Math.max(pad, top) + "px";
+}
+function hideTip() { tipFor = null; tip.classList.remove("on") }
+document.addEventListener("pointerover", e => {
+  if (e.pointerType !== "mouse") return;
+  const el = e.target.closest(SEL);
+  if (el && el !== tipFor) showTip(el); else if (!el && tipFor) hideTip();
+});
+document.addEventListener("pointerleave", hideTip);
+document.addEventListener("click", e => {
+  const fb = e.target.closest(".fbtn[data-kind]");
+  if (fb) { filterKind = fb.dataset.kind; document.querySelectorAll(".fbtn[data-kind]").forEach(b => b.setAttribute("aria-pressed", String(b === fb))); fillRows(); return }
+  if (e.target.closest("#onlyChanged")) { onlyChanged = !onlyChanged; e.target.closest("#onlyChanged").setAttribute("aria-pressed", String(onlyChanged)); document.getElementById("treebox").innerHTML = renderTree(); return }
+  const el = e.target.closest(SEL);
+  if (el) { el === tipFor && e.pointerType !== "mouse" ? hideTip() : showTip(el) } else hideTip();
+});
+document.addEventListener("input", e => { if (e.target.id === "q") { filterText = e.target.value; fillRows() } });
+document.addEventListener("focusin", e => { const el = e.target.closest(SEL); if (el && e.target === el) showTip(el) });
+document.addEventListener("focusout", hideTip);
+document.addEventListener("keydown", e => { if (e.key === "Escape") hideTip() });
+addEventListener("scroll", hideTip, {passive: true});
+addEventListener("resize", hideTip);
+
+const VIEWS = {overview, changes, tree, licenses, quality};
+let current = "overview", rendered = false;
+function show(name, keepHash) {
+  hideTip();
+  current = VIEWS[name] ? name : "overview";
+  stage.innerHTML = `<div class="view${rendered ? "" : " first"}">${VIEWS[current]()}</div>`;
+  rendered = true;
+  if (current === "changes") fillRows();
+  document.querySelectorAll(".dock button").forEach(b => b.dataset.view === current ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"));
+  if (!keepHash) { try { history.replaceState(null, "", "#" + current) } catch (_) {} scrollTo({top: 0}) }
+}
+document.querySelectorAll(".dock button").forEach(b => b.addEventListener("click", () => show(b.dataset.view)));
+addEventListener("hashchange", () => show(location.hash.slice(1), true));
+show(location.hash.slice(1), true);
+</script>
+</body>
+</html>
