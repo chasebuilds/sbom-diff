@@ -196,6 +196,10 @@ What they cover: purl parse and canonicalize cases written from the purl spec ru
 - **Matching needs identity data.** Components with neither a purl nor a stable name cannot be paired; several versions of the same package are paired by version order, which can be wrong when both sides add and drop versions at once.
 - **SBOMs are trusted to describe the build.** A hash change is only visible if both SBOMs carry hashes for the same algorithm.
 
+## Related projects
+
+- [openapi-diff](https://github.com/chasebuilds/openapi-diff): OpenAPI breaking-change detector with SARIF output
+
 ## License
 
 MIT, see [LICENSE](LICENSE).
