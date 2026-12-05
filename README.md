@@ -199,6 +199,7 @@ What they cover: purl parse and canonicalize cases written from the purl spec ru
 ## Related projects
 
 - [openapi-diff](https://github.com/chasebuilds/openapi-diff): OpenAPI breaking-change detector with SARIF output
+- [gha-lint](https://github.com/chasebuilds/gha-lint): offline GitHub Actions workflow security linter
 
 ## License
 
